@@ -1,118 +1,127 @@
 {
- "headline": "Stocks are rising again after the S&P 500's best week since April 2025, led by chip stocks. Behind the rally, October core PCE came in at 3.3%, its highest in about three years, and futures price a near-certain quarter-point Fed hike on Dec 9, so Friday's November jobs report is the last big test before that decision.",
+ "headline": "November's Chicago PMI came in well above forecast and pushed short-term Treasury yields to one-week highs, adding to expectations for a Fed rate hike on Dec 9, while tech stocks led a narrow rally on the last trading day of a losing month.",
  "highlights": [
-  "The rally is narrow. Shortly after the open, the S&P 500 was up 0.55% to 0.6% and the Nasdaq was up 0.9%. Micron rose more than 5% premarket and the Roundhill Memory ETF (DRAM) rose nearly 8%. But the dashboard shows only 36.3% of stocks higher and 7 sectors down. SPY at 731.07 and QQQ at 655.15 are still Bearish and below their sell levels of 743.75 and 672.46. Even after last week's gains, the Nasdaq starts November's last session down about 5% for the month and the S&P 500 down nearly 4%.",
-  "Inflation is pushing the Fed toward a hike. October core PCE rose 3.3% from a year earlier, against a 3.2% forecast, up from 3.1% and the hottest since November 2023. Headline PCE was 3.8%, as expected. As of Nov 29, OIS pricing put the odds of a 25 bp hike on Dec 9 at about 97%, to 4.00%-4.25%, and priced a net 70.5 bp of hikes over the next 12 months. Governor Waller has said a 50 bp move should be considered. Morgan Stanley's Hornbach called 50 bp 'taking it too far.'",
-  "Bonds are not trading like a tightening cycle. The 10-year yield is 4.85%, down 14 bps in 20 days, and the 10y-2y curve has flattened to 25 bps. That fits a market pricing a near-certain Fed hike and slower growth further out. Falling long rates help explain why rate-sensitive XLU (43.58) and XLRE (43.94) are both Bullish. Their sell levels are 44.13 and 44.46.",
-  "The dollar and credit are not confirming a market bottom. The dollar index is 104.41 and at its highs, and UUP at 29.84 sits exactly on its sell level. High-yield spreads are 377 bps and volatile, up 51 bps in 20 days, and HYG (76.71) is Bearish just under its 76.88 sell level. The bottom checklist scores 4 of 8. The VIX has dropped fast to 23.1 and term structure is back to normal, but there has been no 90% up day since the Nov 19 90% down day.",
-  "The labor market still looks tight. Initial jobless claims fell to 189,000 in the week of Nov 21, against 200,000 expected, matching the year's low. October payrolls were +165k with unemployment at 4.1%, and Q3 real GDP grew at a 4.3% annualized rate. Friday's consensus is about +90k payrolls with unemployment holding at 4.1%. One preview said a gain under 75,000 would be needed to shake the December hike call.",
-  "Commodities are mixed. Brent was $94.75 this morning, up $1.30, and WTI was about $84. Both are headed for a monthly loss after October peaks above $100, which fits USO (139.54) and XLE (62.43) staying Bearish. Gold rose as much as 1.4% early, to near $3,700, rebounding from a 15-month low. GLD (334.58) is still Bearish, below its 342.33 sell level."
+  "Growth is running hot. The Chicago PMI rose to 57.4 in November, above the 55.0 consensus and up from 55.3. The dashboard shows Q3 GDP at 4.3% annualized, up from 2.2%, and October payrolls at +165k. After the release, Treasuries fell, lifting yields 3 to 6 bps. The 2-year yield hit 4.78%, its highest since Nov 19. The dashboard's 10y-2y curve is at 25 bps and flagged as flattening, which is what happens when short-term yields rise faster than long-term ones because traders expect Fed hikes.",
+  "The Fed is close to certain to hike. Rate futures (CME FedWatch) put the odds of a quarter-point hike on Dec 9 at about 99% as of Nov 27. That would lift the target range from 3.75-4.00% to 4.00-4.25%. Officials are in their pre-meeting quiet period from Nov 28 through Dec 10, so no Fed speakers this week; the data will set expectations. Governor Waller has said a 50 bp hike should be considered, though markets aren't pricing that much. Recent Fed minutes showed almost all officials expect more hikes.",
+  "Inflation is still moving away from the Fed's 2% target. October core PCE, the Fed's preferred gauge, was 3.3% y/y versus 3.2% expected. Headline PCE was 3.8%. On a monthly basis it was less alarming: headline slowed to +0.3% from +0.5%, and core held at +0.3%. Energy prices are up 22.5% y/y, and the USO trend has been bearish since Nov 9, so the energy part of inflation could ease if oil stays weak.",
+  "Today's stock rally is led by tech but isn't broad. By late morning the S&P 500 was up about 0.6% and the Nasdaq about 1.0%, extending the S&P's best week since April 2025. Even so, the dashboard shows only 40.2% of stocks up and 6 sectors down. SPY (733.54) and QQQ (659.33) remain in bearish trends, below their sell levels of 744.76 and 674.21. XLK (162.52) and NVDA (150.91, with Nvidia in the news over export controls) are also bearish. Sector leadership is defensive: XLV, XLP and XLU are bullish, and XLF turned bullish today.",
+  "The dashboard's market-bottom checklist scores 4/8. The VIX is 22.08 after a fast drop below 25, and futures pricing is back to calm (term structure 0.97). Four signals are still off: no 90% up day since the Nov 19 90% down day; junk-bond spreads at 368 bps, up 24 bps in 20 days, with HYG at 76.71 just under its 76.88 sell level; the dollar at highs (UUP bullish at 29.83, next to its 29.84 level); and a flattening yield curve. Bitcoin around $59,000, heading for a November loss of almost 25%, matches the bearish IBIT trend (32.84).",
+  "Yields are high either way. CNBC had the 10-year at about 4.93% and the 30-year at 5.305% today. The dashboard shows the 10-year at 4.85%, down 14 bps over 20 days. Even so, rate-sensitive XLRE (44.09) and XLU (43.51) are in bullish trends. Friday's jobs report and next week's Fed meeting will test those trends."
  ],
  "releases": [
   {
-   "date": "Nov 25",
-   "event": "Core PCE price index (Oct, y/y)",
-   "actual": "3.3%",
-   "expected": "3.2%",
-   "prior": "3.1%",
-   "read": "Hotter than expected and the highest in about three years. Price gains were spread across more categories. This all but locks in a December hike and keeps 2027 tightening in play."
+   "date": "Nov 30",
+   "event": "Chicago PMI (Nov)",
+   "actual": "57.4",
+   "expected": "55.0",
+   "prior": "55.3",
+   "read": "Well above forecast and the third straight month of expansion. It supports the strong-growth picture and pushed short-term yields higher today."
   },
   {
    "date": "Nov 25",
-   "event": "Core PCE price index (Oct, m/m)",
-   "actual": "0.3%",
-   "expected": "0.3%",
-   "prior": "0.3%",
-   "read": "In line on the month. The y/y jump reflects persistence, not a single spike. Supercore services rose 0.3%, down from 0.4% in September."
+   "event": "Core PCE (Oct, y/y)",
+   "actual": "3.3%",
+   "expected": "3.2%",
+   "prior": "3.1%",
+   "read": "Hotter than expected. The Fed's preferred gauge is moving further from 2%, which makes a December hike close to certain."
   },
   {
    "date": "Nov 25",
    "event": "PCE price index (Oct, y/y)",
    "actual": "3.8%",
    "expected": "3.8%",
-   "prior": "3.7% (revised from 3.6%)",
-   "read": "In line, but September was revised up. Headline is nearly twice the Fed's 2% target. A 1.3% jump in October food PPI points to more food inflation ahead."
+   "prior": "3.6% (dashboard shows 3.7%)",
+   "read": "In line with forecast but still nearly twice the Fed's target. Goods prices are up 4.4% and energy 22.5%."
   },
   {
    "date": "Nov 25",
    "event": "PCE price index (Oct, m/m)",
    "actual": "0.3%",
-   "expected": "0.3%",
+   "expected": "n/a",
    "prior": "0.5%",
-   "read": "Slower monthly pace than September's 0.5% and in line with forecasts. It does little to change the hawkish picture."
+   "read": "The monthly pace slowed and core held at +0.3%, a slightly better short-term signal than the yearly figures."
   },
   {
    "date": "Nov 25",
-   "event": "Initial jobless claims (week of Nov 21)",
-   "actual": "189K",
-   "expected": "200K",
-   "prior": "202K",
-   "read": "Lower than expected and matching the year's low. Seasonal adjustment drove the drop, since unadjusted claims rose about 16,000 before Thanksgiving. Continuing claims fell 95,000 to 1.70M. Layoffs stay low, which supports the Fed's focus on inflation."
+   "event": "Personal saving rate (Oct)",
+   "actual": "4.1%",
+   "expected": "n/a",
+   "prior": "3.6%",
+   "read": "Income grew faster than spending, so households have some cushion for spending into year-end."
+  },
+  {
+   "date": "Late Nov",
+   "event": "Real GDP (Q3, q/q annualized)",
+   "actual": "4.3%",
+   "expected": "n/a",
+   "prior": "2.2%",
+   "read": "Strong acceleration per the dashboard's official data. With 3%+ inflation, it gives the Fed no growth reason to wait."
+  },
+  {
+   "date": "Nov 25",
+   "event": "Initial jobless claims (wk ending Nov 21)",
+   "actual": "189k",
+   "expected": "n/a",
+   "prior": "202k",
+   "read": "Very low layoffs per the dashboard's official data. The job market shows no stress heading into Friday's payrolls."
   }
  ],
  "upcoming": [
   {
-   "date": "Nov 30",
-   "time": "10:30 ET",
-   "event": "Dallas Fed Manufacturing Activity (Nov)",
-   "expected": "n/a",
-   "why": "Prior reading 13.4. A regional check on factory momentum before Tuesday's ISM. Also today: Rubrik (RBRK) earnings."
-  },
-  {
    "date": "Dec 1",
    "time": "10:00 ET",
    "event": "ISM Manufacturing PMI (Nov)",
-   "expected": "55.1",
-   "why": "Prior 55.5, firmly in expansion. Another strong reading plus ISM prices data would add to the hawkish case. Watch XLI (166.54, Neutral) and XLB (51.93, Neutral) for confirmation."
+   "expected": "55.0-55.2 (prior 55.5)",
+   "why": "After the strong Chicago PMI, an upside surprise would add to the case for hikes. Watch the prices-paid detail, since companies keep citing tariff, fuel and freight costs."
   },
   {
    "date": "Dec 1",
    "time": "10:00 ET",
-   "event": "JOLTS Job Openings (Oct)",
+   "event": "JOLTS job openings (Oct)",
    "expected": "n/a",
-   "why": "The first labor read of the week. It tests whether labor demand is cooling or still tight before Friday's payrolls."
+   "why": "A read on labor demand before Friday's payrolls. Strong openings would support the Fed's hawkish lean."
   },
   {
    "date": "Dec 1",
    "time": "05:00 ET",
-   "event": "Euro Area Flash HICP (Nov)",
+   "event": "Eurozone flash CPI (Nov)",
    "expected": "n/a",
-   "why": "European inflation drives ECB pricing and the euro. FXE (100.58) is Bearish while the dollar sits at highs."
+   "why": "Matters for the euro (FXE bearish at 100.51) against a dollar at its highs."
   },
   {
    "date": "Dec 2",
    "time": "08:15 ET",
-   "event": "ADP Private Payrolls (Nov)",
-   "expected": "80K",
-   "why": "Prior 86K. A preview of Friday's jobs report."
+   "event": "ADP private payrolls (Nov)",
+   "expected": "80k (prior 86k)",
+   "why": "An early look at private-sector hiring before Friday's jobs report."
   },
   {
    "date": "Dec 3",
    "time": "08:30 ET",
-   "event": "Initial Jobless Claims (week of Nov 28)",
-   "expected": "n/a",
-   "why": "Prior 189K, the year's low. Holiday seasonal adjustment could make the number noisy."
+   "event": "Initial jobless claims (wk ending Nov 28)",
+   "expected": "n/a (prior 189k)",
+   "why": "Holiday weeks make the data noisy. A reading near 189k would confirm the job market is tight."
   },
   {
    "date": "Dec 3",
    "time": "10:00 ET",
    "event": "ISM Services PMI (Nov)",
-   "expected": "n/a",
-   "why": "Services drive sticky core inflation. Watch the prices-paid detail after the 3.3% core PCE print."
+   "expected": "54.6 (prior 54.5)",
+   "why": "Services are most of the economy and drive sticky services inflation, so watch the prices component."
   },
   {
    "date": "Dec 4",
    "time": "08:30 ET",
-   "event": "Nonfarm Payrolls / Unemployment Rate (Nov)",
-   "expected": "+90K / 4.1%; avg hourly earnings +0.3% m/m",
-   "why": "Prior +165K / 4.1%. This is the last big report before the Dec 9 FOMC decision and its new projections. A strong print could revive talk of a 50 bp hike. A gain under 75K would put the December hike call in question."
+   "event": "Nonfarm payrolls / unemployment / avg hourly earnings (Nov)",
+   "expected": "82k-90k payrolls (prior 165k); unemployment 4.1-4.2% (prior 4.1%); wages +0.3% m/m (prior 0.4%)",
+   "why": "The last big data point before the Dec 8-9 FOMC. A strong number or hot wages could revive talk of a 50 bp hike and pressure SPY, QQQ and IWM. A weak one could test hike expectations."
   },
   {
-   "date": "Dec 4",
-   "time": "10:00 ET",
-   "event": "UMich Consumer Sentiment, Prelim (Dec)",
-   "expected": "n/a",
-   "why": "The inflation-expectations components matter with headline PCE at 3.8% and core at 3.3%."
+   "date": "Nov 28-Dec 10",
+   "time": "All week",
+   "event": "Fed blackout period (FOMC decision Dec 9, 2:00 ET)",
+   "expected": "+25 bp hike to 4.00-4.25% (~99% priced by futures)",
+   "why": "Fed officials can't speak publicly until after the Dec 9 decision, so this week's data will set market expectations."
   }
  ],
  "sources": [
@@ -125,37 +134,37 @@
    "title": "Stock Market News for Nov 30, 2026 - November 30, 2026 - Zacks.com"
   },
   {
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html",
-   "title": "Stock market today: Dow, S&P 500, Nasdaq rise as stocks look to build on last week's gains"
-  },
-  {
-   "url": "https://www.ic.com/blog/general-market-analysis-30-november-2026-ic/",
+   "url": "https://ic.com/blog/general-market-analysis-30-november-2026-ic",
    "title": "General Market Analysis"
   },
   {
-   "url": "https://journalarta.com/en/2026/11/30/us-stocks-to-watch-today-hd-visa-ma-and-more-november-30-2026/",
-   "title": "US Stocks to Watch Today: HD, Visa, MA and More (November 30, 2026)"
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-30-2026",
+   "title": "Stock Market Today Live, November 30, 2026: Tech Stocks Lead the Market Higher"
+  },
+  {
+   "url": "https://eurasiabusinessnews.com/2026/11/30/stock-market-today-november-30-2026-tech-stocks-keep-regaining-ground/",
+   "title": "Stock Market Today, November 30, 2026: Tech Stocks Keep Regaining Ground"
+  },
+  {
+   "url": "https://www.stl.news/stock-market-today-november-30-2026-1030-am-et/",
+   "title": "Stock Market Today Update at 10:30 AM ET"
+  },
+  {
+   "url": "https://247wallst.com/investing/2026/11/30/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-3/",
+   "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell - 24/7 Wall St."
+  },
+  {
+   "url": "https://www.uspress.news/stock-market-today-update-at-1030-am-et/",
+   "title": "Stock Market Today Update at 10:30 AM ET - USPress.News"
   },
   {
    "url": "https://algotradealert.substack.com/p/stock-market-update-friday-november-64a",
    "title": "Daily Stock Market Update"
   },
   {
-   "url": "https://seekingalpha.com/news/3430413-arconic-not-currently-involved-in-any-sales-talks-wsj",
-   "title": "Top Stocks for 2026"
-  },
-  {
-   "url": "https://seekingalpha.com/news/3440130-carlos-ghosn-released-on-9m-bail",
-   "title": "Top Stocks for 2026 with Steven Cress\u2013Register Now"
-  },
-  {
-   "url": "https://algotradealert.substack.com/p/stock-market-update-tuesday-november-ed5",
-   "title": "Daily Stock Market Update"
-  },
-  {
-   "url": "https://admiralmarkets.com/analytics/traders-blog/fed-rate-decision-december-2026-preview",
-   "title": "Fed Meeting December 2026: Date and Time, Rate Hike Odds"
+   "url": "https://investedge360.com/blog/fed-meeting-december-2026-gold-silver-stock-market",
+   "title": "Fed Meeting December 2026: Impact on Gold, Silver and Stocks"
   }
  ],
- "generated": "2026-11-30 10:01"
+ "generated": "2026-11-30 15:01"
 }
