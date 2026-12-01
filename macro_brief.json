@@ -1,161 +1,175 @@
 {
- "headline": "With the 10-year Treasury yield touching 5% and the dollar near a 20-month high, markets see a Fed rate hike on Dec 9 as a certainty after October's core PCE beat forecasts. Stocks are rallying on AI chip news anyway, and Friday's November jobs report is the last major test before the meeting.",
+ "headline": "Stocks are clawing back part of their worst November since 2008 on an AI-chip rebound, but strong ISM and JOLTS data pushed the 10-year Treasury yield back above 5%, keeping a December 9 Fed hike almost fully priced and putting pressure on rate-sensitive assets.",
  "highlights": [
-  "The Fed is almost certain to raise rates again. Core PCE, the Fed's preferred inflation gauge, rose to 3.3% y/y in October against a 3.2% forecast. That is up from 3.1% and the highest in almost three years. Traders now treat a Dec 9 hike as a certainty, with about a 5.7% chance of a half-point move. The dashboard shows the same picture: Fed funds at 4.00% (raised from 3.75% on Sep 17), CPI at 4.1%, PCE at 3.8% and Q3 GDP at 4.3%. That is an economy running hot, not one that needs relief.",
-  "Rates and the dollar are still the biggest pressure on markets. The 10-year yield rose as much as 7.4 bps to 5% this morning, above the dashboard's 4.94% close from Nov 27, and the 30-year is at 5.37%. The dollar index slipped to 104.18 today after hitting a 20-month high of 104.59 on Monday. The dashboard still reads the dollar as 'At Highs', and UUP (29.86, bullish) sits right at its 29.89 sell level. FXE (euro) is bearish at 100.43. The curve is flattening, with 10y-2y at 19 bps, which is what you'd expect when the market is pricing more hikes.",
-  "Stocks are bouncing, but the dashboard's trends haven't turned. The S&P 500 rose 0.65% Monday to 7,344.73 and the Nasdaq rose 1.45%, after November losses of 3.11% and 3.77%. It was the S&P's worst month since March. This morning Nvidia was up about 4% before the open on a multiyear deal with Cerebras and a computer for use in orbit designed with SpaceX, and CEO Jensen Huang testifies to Congress today. SPY (737.26) and QQQ (664.70) are both still bearish and below their sell levels of 747.45 and 678.11. NVDA (159.02) would stay below its 169.36 sell level even after a 4% gain. XLK (164.12) is bearish, AVGO turned neutral today, and XLC turned bullish today.",
-  "The market-bottom checklist is at 4/8. The VIX has dropped quickly: it closed down 7.8% at 21.96 Monday, and the dashboard reads 20.46. Volatility term structure is back to normal (0.95), 64% of stocks are above their 50-day averages, and 10+ sectors rose together. The four signals still off are all macro: junk spreads are 'volatile' at 368 bps (+24 bps in 20 days), the dollar hasn't reversed, the curve is flattening, and there has been no 90% up day since the Nov 19 90% down day. HYG (76.24, bearish) is sitting just above its 75.96 buy level.",
-  "The defensive-sector lean continues. XLV, XLP and XLU have been bullish since mid-October, and XLF turned bullish Nov 30. Small caps and real assets have not joined in. IWM is bearish at 273.70 against a 277.90 sell level. Gold (GLD 333.33) and copper (CPER) are bearish, and XLRE has only just moved to neutral even with yields near 5%. Oil rose more than $1 after its first monthly loss since June because of attacks on shipping in the Strait of Hormuz. USO (143.88) and XLE (63.13) are pressing their sell levels of 144.46 and 63.48 but are still marked bearish.",
-  "What to watch this week: ISM Manufacturing and JOLTS are out at 10:00 ET today. Economists expect manufacturing to ease to about 55 and the prices-paid index to cool to about 71 from 75.2. Friday's payrolls are expected at 92K, down from 165K, with unemployment at 4.1%. One piece of analysis put the line at about 115K: payrolls above that, with firm wages, would support the case for a hike and a strong dollar. A print below 50K or a higher unemployment rate would challenge talk of a second straight hike."
+  "Rates are today's main story. The 10-year yield rose about 12 bps to roughly 5.05% and the 2-year about 10 bps to roughly 4.83%, after factory and job-openings data both came in above forecasts. The dashboard's 4.94% 10-year reading is the Nov 27 FRED close, so it doesn't include today's jump. Today's move reverses much of the 11 bp decline over 20 days that kept the 'rates stable' bottom signal off. The 10y-2y curve is about 19-21 bps.",
+  "The Fed meets Dec 8-9. Markets put about 99% odds (CME FedWatch, Nov 27) on a 25 bp hike from 3.75-4.00% to 4.00-4.25%. Governor Waller said in mid-November that a 50 bp hike should be considered. The dashboard's inflation data supports the hawkish lean: October core PCE was 3.3% (prior 3.1%), headline CPI 4.1%, Q3 GDP 4.3% annualized, and jobless claims were near multi-decade lows at 189k. That backdrop fits the dollar signal at highs (DXY 104.73, UUP Bullish and sitting on its 29.92 sell level), the Bearish trend in FXE, and weakness in gold (GLD Bearish at 331.54; gold fell about 1.1% midday).",
+  "In equities, a 2.6-2.8% midday gain in Nvidia led a tech rebound after XLK lost nearly 10% in November. Cerebras jumped on a multiyear Nvidia partnership while Jensen Huang testified in Washington. At midday the S&P 500 was up about 0.8% at roughly 7,401 and the Nasdaq about 1.1%. The rally is narrow: only 49.7% of stocks are up and Microsoft is down about 2.3%. SPY (739.29) and QQQ (669.93) are still Bearish and below their sell levels of 748.24 and 680.24, and AVGO turned Neutral today.",
+  "The bottom checklist is at 4/8. VIX is 19.33 after a fast drop below 25 (it closed at 21.96 Monday), the term structure is calm, 63% of stocks are above their 50-day averages, and 10 or more sectors rose together. Credit and the dollar haven't confirmed yet. HY spreads are 360 bps and volatile (+17 bps in 20 days), and HYG (76.25) is Bearish and near its 75.95 buy level. There has been no 90% up day since the Nov 19 90% down day.",
+  "In oil, February Brent rose about 1.4% to roughly $91.67 and WTI traded around $83.4 on Iranian claims of mine strikes on tankers near Hormuz, after November's steep monthly drop. USO (143.60) and XLE (63.21) are both Bearish but sit just under their sell levels of 144.48 and 63.51. A sustained oil bid would add to the inflation worries in the bond market.",
+  "Defensive and rate-sensitive groups are diverging. XLU (Bullish, 43.76) and XLP (Bullish, 90.33) remain the steadiest sector trends. XLRE turned Neutral today and AMT turned Bearish as yields climbed back above 5%. In industrials, XLI (169.99, Neutral) is just under its 170.53 sell level after the ISM beat, with new orders and hiring picking up."
  ],
  "releases": [
   {
-   "date": "Nov 30",
-   "event": "MNI Chicago PMI (Nov)",
-   "actual": "57.4",
-   "expected": "54.2",
-   "prior": "n/a",
-   "read": "Much stronger than expected. It backs up October's 55.5 ISM reading and the dashboard's 4.3% Q3 GDP, a strong economy that gives the Fed little reason to hold off on a hike."
+   "date": "Dec 1",
+   "event": "ISM Manufacturing PMI (Nov)",
+   "actual": "55.4",
+   "expected": "55.0",
+   "prior": "55.5",
+   "read": "Beat forecasts and marked an 11th straight month of expansion. New orders rose to 56.9 from 55.5 and employment grew faster; production fell 4.2 points. The beat supports the Fed-hike case and helped lift yields."
   },
   {
-   "date": "Nov 30",
-   "event": "Dallas Fed Manufacturing Index (Nov)",
-   "actual": "6.8",
-   "expected": "n/a",
-   "prior": "n/a",
-   "read": "Fell but is still positive. A softer regional reading in contrast to Chicago's surge, so factory momentum is mixed going into today's ISM."
+   "date": "Dec 1",
+   "event": "ISM Manufacturing Prices Paid (Nov)",
+   "actual": "70.2",
+   "expected": "72.0",
+   "prior": "75.2",
+   "read": "Cooler than expected, down about 5 points, but still high. 96% of respondents reported paying the same or higher prices, and diesel costs are elevated. That is too little relief to change the December hike outlook."
   },
   {
-   "date": "Nov 25",
-   "event": "Core PCE (Oct, y/y)",
-   "actual": "3.3%",
-   "expected": "3.2%",
-   "prior": "3.1%",
-   "read": "Hotter than expected and the highest in almost three years, though the 0.3% monthly rise was in line. Markets read it as making a December hike close to certain, which fits the 10y near 5% and the dollar near its highs."
-  },
-  {
-   "date": "Nov 25",
-   "event": "PCE Price Index (Oct, y/y)",
-   "actual": "3.8%",
-   "expected": "3.8%",
-   "prior": "3.6%",
-   "read": "In line, but nearly double the Fed's 2% target and rising. The dashboard's FRED data shows the prior as 3.7%, possibly after a revision."
+   "date": "Dec 1",
+   "event": "JOLTS Job Openings (Oct)",
+   "actual": "7.739M",
+   "expected": "7.46M",
+   "prior": "7.525M (rev.)",
+   "read": "Well above consensus, near a 2.5-year high. Quits held at 2.1% and hiring was steady at 5.4M. A tight labor market adds to the hawkish pressure on the front end of the yield curve."
   },
   {
    "date": "Week of Nov 21",
-   "event": "Initial Jobless Claims (k)",
-   "actual": "189",
+   "event": "Initial Jobless Claims",
+   "actual": "189K",
    "expected": "n/a",
-   "prior": "202",
-   "read": "Very low and falling, so few layoffs. A tight job market gives the Fed room to stay focused on inflation."
+   "prior": "202K",
+   "read": "Near the lowest levels since the late 1960s, with a 4-week average of about 196K. There is no sign of layoffs that would hold back the Fed."
+  },
+  {
+   "date": "Late Nov",
+   "event": "Core PCE (Oct, y/y)",
+   "actual": "3.3%",
+   "expected": "n/a",
+   "prior": "3.1%",
+   "read": "The Fed's preferred inflation gauge sped up and is well above the 2% target. This is the main reason markets fully price a hike next week."
   }
  ],
  "upcoming": [
   {
    "date": "Dec 1",
-   "time": "10:00 ET",
-   "event": "ISM Manufacturing PMI (Nov)",
-   "expected": "55.0 (some forecasts 55.2); Prices 71.0-71.4 vs 75.2 prior",
-   "why": "Prices paid is the inflation signal to watch. Cooling there could ease pressure on yields, while a high reading would support the hike pricing and the bullish UUP trend."
-  },
-  {
-   "date": "Dec 1",
-   "time": "10:00 ET",
-   "event": "JOLTS Job Openings (Oct)",
-   "expected": "7.44M (prior 7.52M)",
-   "why": "Openings near this year's highs would show strong demand for workers ahead of Friday's payrolls."
-  },
-  {
-   "date": "Dec 1",
-   "time": "Daytime / after close",
-   "event": "Nvidia CEO Jensen Huang's Congressional testimony; Marvell (MRVL) earnings after close",
+   "time": "After close",
+   "event": "Marvell Technology earnings (MRVL)",
    "expected": "n/a",
-   "why": "Tests whether the AI chip rally can push NVDA, XLK and QQQ through their sell levels (169.36 / 168.92 / 678.11)."
+   "why": "A test of the AI-chip rebound driving today's gains in NVDA, AVGO and MU, all of which are still Bearish or Neutral on the dashboard."
   },
   {
    "date": "Dec 2",
-   "time": "8:15 ET",
-   "event": "ADP Private Payrolls (Nov)",
-   "expected": "80K (prior 86K)",
-   "why": "A preview of Friday's payrolls. Salesforce and Snowflake also report this day, another read on software and AI demand."
+   "time": "08:15 ET",
+   "event": "ADP Employment (Nov)",
+   "expected": "80K",
+   "why": "A preview of Friday's payrolls report (prior 86K). A strong print would add to the upward pressure on yields."
   },
   {
    "date": "Dec 3",
-   "time": "8:30 ET",
-   "event": "Initial Jobless Claims (weekly)",
-   "expected": "188K (prior 189K)",
-   "why": "Claims staying below 200K would confirm few layoffs, which keeps the Fed free to hike."
+   "time": "08:30 ET",
+   "event": "Initial Jobless Claims",
+   "expected": "188K",
+   "why": "Claims near multi-decade lows support the case for further Fed tightening (prior 189K)."
+  },
+  {
+   "date": "Dec 3",
+   "time": "TBD",
+   "event": "Challenger Layoffs (Nov)",
+   "expected": "n/a",
+   "why": "October announced job cuts were 44K, led by food and technology."
   },
   {
    "date": "Dec 3",
    "time": "10:00 ET",
    "event": "ISM Services PMI (Nov)",
-   "expected": "54.5-54.6 (prior 54.5)",
-   "why": "Services is the larger part of the economy. The prices index (prior 73.0, no forecast) is a key inflation gauge before the Fed."
+   "expected": "54.5",
+   "why": "Services is the larger share of the economy. The prices index (prior 73.0, no forecast) is a key inflation read before the Fed meeting."
+  },
+  {
+   "date": "Dec 3",
+   "time": "10:00 ET",
+   "event": "Factory Orders",
+   "expected": "n/a",
+   "why": "Adds to today's ISM read on manufacturing demand and matters for XLI, which is near its sell level."
+  },
+  {
+   "date": "Dec 3",
+   "time": "After close",
+   "event": "Salesforce earnings (CRM)",
+   "expected": "n/a",
+   "why": "A read on software and AI demand, which matters for XLK and MSFT, both in Bearish trends."
   },
   {
    "date": "Dec 4",
-   "time": "8:30 ET",
+   "time": "08:30 ET",
    "event": "Nonfarm Payrolls (Nov)",
-   "expected": "92K (prior 165K); unemployment 4.1%; avg hourly earnings +0.3% m/m",
-   "why": "The last big data point before the Fed. A strong print would add to dollar strength and curve flattening. A weak one could help IWM, XLRE and GLD."
+   "expected": "90K",
+   "why": "The week's main event (prior 165K). A big beat could revive talk of a 50 bp hike or a follow-up move in March."
+  },
+  {
+   "date": "Dec 4",
+   "time": "08:30 ET",
+   "event": "Unemployment Rate (Nov)",
+   "expected": "4.1%",
+   "why": "Unchanged is expected (prior 4.1%). A rise would be the main dovish surprise against the hiking narrative."
   },
   {
    "date": "Dec 4",
    "time": "10:00 ET",
-   "event": "UMich Consumer Sentiment (Dec prelim)",
+   "event": "UMich Consumer Sentiment, prelim (Dec)",
    "expected": "n/a",
-   "why": "Watch inflation expectations within the survey for signs that high inflation is becoming entrenched."
+   "why": "Inflation-expectations readings matter with headline CPI at 4.1%."
   },
   {
    "date": "Dec 8",
    "time": "All day",
-   "event": "FOMC two-day meeting begins (decision and projections Dec 9, 2:00 ET)",
-   "expected": "Hike priced as certain; ~5.7% odds of a 50 bp move",
-   "why": "The guidance and projections will decide whether yields and the dollar peak. Strategists say a calm meeting could mark the dollar's high."
+   "event": "FOMC two-day meeting begins (decision Dec 9, 2:00 PM ET, with new projections)",
+   "expected": "+25 bp to 4.00-4.25% (~99% priced)",
+   "why": "The dot plot will set expectations for tightening in 2027, which matters for the 10-year above 5%, the dollar at highs, and rate-sensitive XLRE and XLU."
   }
  ],
  "sources": [
   {
-   "url": "https://www.kitco.com/news/off-the-wire/2026-12-01/world-stocks-kick-december-gains-dollar-eases",
-   "title": "World stocks kick off December with gains, dollar eases"
+   "url": "https://uk.finance.yahoo.com/news/stock-market-news-dec-1-075900786.html",
+   "title": "Stock Market News for Dec 1, 2026"
   },
   {
-   "url": "https://tradingeconomics.com/united-states/30-year-bond-yield",
-   "title": "United States 30 Year Bond Yield - Quote - Chart - Historical Data - News"
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-midday-dec-1-markets-edge-higher-as-stocks-attempt-recovery-from-worst-november-since-2008/",
+   "title": "Stock Market Midday, Dec. 1: Markets Edge Higher as Stocks Attempt Recovery From Worst November Since 2008"
   },
   {
-   "url": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html",
-   "title": "Treasury yields inch higher as investors await jobs data"
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html",
+   "title": "Stock market today: Dow, S&P 500, Nasdaq rise as AI trade rebounds, Jensen Huang testifies in D.C."
   },
   {
-   "url": "https://fred.stlouisfed.org/series/DFII10",
-   "title": "Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed (DFII10)"
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026",
+   "title": "Stock Market Today Live, December 1, 2026: Nvidia and Tech Stocks Rise After the Open"
   },
   {
-   "url": "https://fred.stlouisfed.org/series/DGS10",
-   "title": "Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis (DGS10)"
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-1-171516681.html",
+   "title": "Stock Market Midday, Dec. 1: Markets Edge Higher as Stocks Attempt Recovery From Worst November Since 2008"
   },
   {
-   "url": "https://www.ksat.com/business/2026/12/01/asian-shares-are-mixed-after-technology-stocks-led-gains-on-wall-street/",
-   "title": "World markets are mixed after technology stocks led gains on Wall Street"
+   "url": "https://investrade.com/mid-morning-look-december-01-2026/",
+   "title": "Mid-Morning Look: December 01, 2026 - Investrade"
   },
   {
-   "url": "https://fortune.com/article/price-of-oil-12-01-2026/",
-   "title": "Current price of oil as of December 1, 2026"
+   "url": "https://www.everhint.com/stock-market-news-december-01-2026-morning-update-last-12-hours-pacific-time/",
+   "title": "Stock Market News \u2014 December 01, 2026 \u2014 Morning Update \u2014 Last 12 Hours (Pacific Time)"
   },
   {
-   "url": "https://fred.stlouisfed.org/series/T10Y2Y",
-   "title": "10-Year Treasury Constant Maturity Minus 2-Year Treasury Constant Maturity (T10Y2Y)"
+   "url": "https://journalarta.com/en/2026/12/01/us-stocks-to-watch-today-ibm-ctas-adp-and-more-december-1-2026/",
+   "title": "US Stocks to Watch Today: IBM, CTAS, ADP and More \u2014 JournalArta Global"
   },
   {
-   "url": "https://stockmarketwatch.com/bonds/reports/december-2026",
-   "title": "Treasury Yields & Bond Market \u2014 Monthly Report December 2026"
+   "url": "https://www.stl.news/stock-market-update-december-1-2026-1030-am-et/",
+   "title": "Stock Market Update"
   },
   {
-   "url": "https://www.earningswhispers.com/calweek/20261207",
-   "title": "Earnings Whispers"
+   "url": "https://finance.yahoo.com/news/stock-market-today-jan-13-175518039.html",
+   "title": "stock market today jan 13 175518039"
   }
  ],
- "generated": "2026-12-01 10:00"
+ "generated": "2026-12-01 15:00"
 }
