@@ -1,145 +1,146 @@
 {
- "headline": "A December Fed rate hike already looks almost fully priced, and this morning the rise in yields is starting to hit stocks: the 10-year Treasury yield is back above 5%, Brent crude jumped 4.8% on attacks on ships near the Strait of Hormuz, and the factory data came in firm, all of which caps the three-day stock rebound before Friday's jobs report and next Wednesday's Fed decision.",
+ "headline": "The Fed is widely expected to raise rates on Dec 9. Strong factory and job-openings data and Middle East oil supply fears pushed the 10-year Treasury yield back above 5%, and today's softer ADP report hasn't changed that view, while money is moving out of tech and into defensive sectors.",
  "highlights": [
-  "The rally is meeting higher rates. The S&P 500 rose 0.8% to 7,404.20 on Tuesday, its first close above the 200-day average since Nov 16, and the Nasdaq rose 1.3% as the Philadelphia chip index jumped 4.7%. At the same time, the 10-year Treasury yield rose about 13 bps to roughly 5.05-5.07%. The dashboard's 4.93% 10-year reading is FRED's Nov 30 figure, so it does not yet include that jump. The dashboard trends agree with the cautious tone: SPY (739.83) and QQQ (666.75) are still Bearish and below their sell levels of 750.65 and 683.01, and the Nasdaq is still about 10% below its October high.",
-  "Tech is leading lower this morning. Before the open, Nasdaq-100 futures and QQQ were down roughly 0.5-0.7%, while Dow futures were up. The trigger was congressional testimony and reports that some Nvidia chips were diverted to China. NVDA is at 150.50 on the dashboard, below the $156.67 it closed at Tuesday, with a Bearish trend since Oct 16 and a sell level of 167.47. XLK (163.98) is the only Bearish sector ETF. AVGO, which rose 5.4% Tuesday, turned Neutral on Dec 1.",
-  "Oil and the dollar are pushing in the same direction as yields. Brent closed at $94.79, up 4.81%. USO (146.08) and XLE (63.97) both turned Neutral today and sit just under their sell levels of 146.57 and 64.06. The dollar index is up 0.29% at about 104.74 and the dashboard marks it AT HIGHS. UUP is Bullish at 29.91, just below its sell level of 29.96, while FXE, GLD, SLV and IBIT all stay Bearish. That fits a market pricing tighter policy.",
-  "The inflation-and-growth mix still supports a hike. On the dashboard, October core PCE rose to 3.3% from 3.1%, headline CPI is 4.1%, Q3 GDP grew 4.3%, and jobless claims fell to 189k. Tuesday's ISM manufacturing index came in at 55.4, above the 55.0 expected, with new orders up to 56.9 and the jobs index up to 54.2. Prices paid eased to 70.2 from 75.2, but that is still high. After the October hold, CME futures priced roughly an 85% chance of a quarter-point hike to 4.00-4.25% on Dec 9, and recent previews call the hike almost fully priced.",
-  "Hiring is cooling even as job openings rise. ADP's private payrolls rose 76k in November, about in line, but October was revised down to 67k from 86k and the gains were concentrated in education and health. JOLTS openings, by contrast, rose to 7.74M, a 2.5-year high. Friday's payrolls report is the swing factor. Consensus is about 85-90k with unemployment at 4.1%. A print above 150k would raise talk of back-to-back hikes in December and January. A print below 50k would leave December likely but cast doubt on January.",
-  "The market-bottom checklist scores 4/8. VIX is at 19.4, breadth is strong (79.4% of stocks up, 68% above their 50-day averages), and 10 or more sectors have risen together. The four signals still off are all tied to tight financial conditions: the dollar is at highs, the yield curve is flattening (2s10s at 19 bps), junk spreads widened 17 bps in 20 days to 360 bps (HYG Bearish at 76.31), and there has been no 90% up day yet. Leadership is defensive: XLV, XLP, XLU and XLRE are all Bullish even with yields near 5%."
+  "The Fed raised rates in September and is now expected to do it again. At the October meeting it held steady, but two officials voted for a quarter-point hike. Markets now see a December 9 hike as nearly certain, which would lift the dashboard's 4.00% fed funds upper bound to 4.25%. Inflation explains why: core PCE, the Fed's gauge, rose to 3.3% from 3.1%, headline CPI is 4.1%, Q3 GDP grew 4.3% and jobless claims are just 189k. Fed officials are in their pre-meeting quiet period, so none are scheduled to speak this week. Chair Kevin Warsh holds a press conference after the decision.",
+  "Bonds sold off sharply on Tuesday. The 10-year yield rose 13 bps to about 5.05% after the stronger ISM and job-openings data and renewed attacks on shipping in the Strait of Hormuz, and it stayed above 5% today. The dashboard's 4.93% is the Nov 30 official (FRED) reading, so it doesn't include this move yet. With the 10y-2y spread at only 19 bps and still flattening, more of the pressure is at the short end. That fits a market pricing a hike. The dollar index at 104.85 is 'at highs', and UUP (29.97) sits right at its 29.98 sell level in a bullish trend. Both work against GLD, SLV and FXE, which all have bearish trends.",
+  "Oil is an inflation risk the Fed can't control. Middle East tensions are driving supply fears, and USO (144.82) and XLE (63.58) both turned neutral today, each just under its sell level (146.16 and 63.95). WMB (72.43) is already above its 71.64 sell level. Higher crude adds to the core PCE problem and makes it harder for the Fed to stop after one hike.",
+  "Today's market split along sector lines, not a broad sell-off. At midday the Dow was up about 0.7\u20130.8% while the Nasdaq fell, with Nvidia down about 2.3% as the biggest drag. Reports cited high rates raising the cost of data-center buildout and the risk of more regulation after last month's Democratic election wins. The dashboard shows the same picture. XLV, XLP and XLU are bullish, with XLU (44.62) and NEE (87.82) just above their sell levels. XLK, QQQ, NVDA (152.76), MSFT, GOOGL and AMD remain bearish. SPY (740.42) is bearish but still above its 704.79 buy level.",
+  "The market-bottom checklist is half complete at 4/8. VIX is 18.53 after a fast drop below 25, 71.3% of stocks are up today and only 3 sectors are down. The S&P 500 also closed back above its 200-day average Tuesday, at 7,404. The signals still off all relate to rates and credit: the dollar is at highs, the curve is flattening, junk spreads are volatile at 351 bps (+11 bps in 20 days, HYG bearish at 76.35), and there has been no 90% up day since the Nov 19 90% down day.",
+  "Friday's jobs report is the last major data before the Fed. Payrolls are expected to rise about 90k, down from 165k in October, with unemployment at 4.1% and wages up 0.3% m/m. Since a hike is almost fully priced, a strong number would mainly raise expectations for further hikes in 2027. November CPI comes Dec 10, the morning after the decision."
  ],
  "releases": [
+  {
+   "date": "Dec 2",
+   "event": "ADP private payrolls (Nov)",
+   "actual": "+76k",
+   "expected": "+80k",
+   "prior": "+67k (revised from +86k)",
+   "read": "Slightly below forecast, and October was revised down by 19k. Gains were narrow, led by construction and education/health. Base pay rose 3.3% y/y and gross pay 4.8%. This is a modest soft spot, not enough to change the near-certain Dec 9 hike."
+  },
   {
    "date": "Dec 1",
    "event": "ISM Manufacturing PMI (Nov)",
    "actual": "55.4",
    "expected": "55.0",
    "prior": "55.5",
-   "read": "Above forecast and near a four-year high, with 11 straight months of expansion. New orders rose to 56.9 and the jobs index to 54.2, while production fell to 54.8. Prices paid dropped to 70.2 from 75.2 but are still high. Strong demand plus sticky input costs helped push the 10-year yield above 5%."
+   "read": "Better than expected. It was the 11th straight month of expansion, with new orders and hiring growing faster. This helped drive Tuesday's bond sell-off and is consistent with the dashboard's 4.3% Q3 GDP."
   },
   {
    "date": "Dec 1",
-   "event": "JOLTS Job Openings (Oct)",
-   "actual": "7.74M",
-   "expected": "n/a (beat consensus by roughly 280k)",
-   "prior": "7.53M",
-   "read": "Openings hit a 2.5-year high, which points to firm labor demand and supports the hawkish case. The quits rate slipped to 2.1% from 2.2%, so workers do not seem confident enough to change jobs, which limits the wage-pressure signal."
+   "event": "ISM Manufacturing Prices Paid (Nov)",
+   "actual": "70.2",
+   "expected": "72.0",
+   "prior": "n/a (index fell 5 points)",
+   "read": "Cooler than expected, the one encouraging inflation sign this week. Still, 70 is a high level, and since the survey oil has risen on Middle East supply fears."
   },
   {
-   "date": "Dec 2",
-   "event": "ADP Private Payrolls (Nov)",
-   "actual": "+76k",
-   "expected": "+75k to +80k",
-   "prior": "+67k (revised from +86k)",
-   "read": "Roughly in line, but October was revised down and the gains were narrow: services added 73k and goods producers only 3k. Pay for workers staying in their jobs rose 3.3% y/y, up 0.1 point from October. It adds little either way before Friday's official jobs report."
+   "date": "Dec 1",
+   "event": "JOLTS job openings (Oct)",
+   "actual": "7.739M",
+   "expected": "7.44M",
+   "prior": "7.525M",
+   "read": "Much stronger than expected, the highest in nearly 2.5 years. This points to firm labor demand, which supports a hike. One caveat: the quits rate slipped to 2.1% from 2.2%, so workers may not be confident enough to push wages much higher."
   }
  ],
  "upcoming": [
   {
-   "date": "Dec 2",
-   "time": "After close",
-   "event": "Earnings: three large software companies",
-   "expected": "n/a",
-   "why": "This tests whether AI spending is paying off while XLK and QQQ trend Bearish and the chip stocks are under pressure this morning."
-  },
-  {
    "date": "Dec 3",
    "time": "8:30 ET",
-   "event": "Initial Jobless Claims (week ended Nov 28)",
-   "expected": "n/a",
-   "why": "The last reading was very low at 189k, and the week includes Thanksgiving. Claims staying this low would add to hike pricing ahead of payrolls."
+   "event": "Initial jobless claims (week ended Nov 28)",
+   "expected": "188k",
+   "why": "Last reading was 189k, near cycle lows per the dashboard. Another sub-200k print would add to the case that the job market is tight enough to justify a hike."
   },
   {
    "date": "Dec 3",
    "time": "10:00 ET",
    "event": "ISM Services PMI (Nov)",
+   "expected": "54.5",
+   "why": "Services make up most of the economy and drive core inflation. A beat, especially with firm prices, would push yields up further and keep pressure on XLK and QQQ."
+  },
+  {
+   "date": "Dec 3",
+   "time": "n/a",
+   "event": "Nvidia CEO testimony, Senate Banking Committee",
    "expected": "n/a",
-   "why": "Watch the prices-paid index after manufacturing input costs eased to 70.2. Strong services activity would add to the case for hikes."
+   "why": "NVDA (152.76, bearish since Oct 16) is the market's biggest AI weight and fell again today. Comments on regulation could move XLK, SMH-type chip stocks, MU and AMD."
+  },
+  {
+   "date": "This week",
+   "time": "n/a",
+   "event": "Marvell earnings",
+   "expected": "n/a",
+   "why": "A check on AI chip demand as the AI trade tries to stabilize. It's relevant to AVGO (343.05, neutral since Dec 1) and the bearish semis on the dashboard."
   },
   {
    "date": "Dec 4",
    "time": "8:30 ET",
-   "event": "Nonfarm Payrolls & Unemployment Rate (Nov)",
-   "expected": "+85k to +90k; 4.1%",
-   "why": "October was +165k and Goldman expects +80k. A print above 150k or wage growth of 0.4% or more raises the odds of a January hike too, which would mean higher yields and a stronger dollar (UUP near its 29.96 sell level). A print below 50k would ease pressure on QQQ, GLD and IBIT."
+   "event": "Nonfarm payrolls / unemployment / avg hourly earnings (Nov)",
+   "expected": "+90k / 4.1% / +0.3% m/m",
+   "why": "Prior was +165k and 4.1%. This is the last major data before the Fed. With a hike nearly priced in, the report mainly shapes expectations for 2027 policy and the 10-year near 5%."
   },
   {
    "date": "Dec 7",
-   "time": "15:00 ET",
-   "event": "Consumer Credit (Oct)",
+   "time": "n/a",
+   "event": "Consumer credit (Oct)",
    "expected": "n/a",
-   "why": "Shows whether households are leaning on revolving credit as rates rise. Relevant to the Bullish XLY trend."
+   "why": "Shows whether households are leaning on revolving credit to keep spending as rates rise. Relevant to XLY (121.55, bullish) and the card networks V and MA."
   },
   {
    "date": "Dec 8",
-   "time": "6:00 ET",
-   "event": "NFIB Small Business Optimism (Nov)",
+   "time": "n/a",
+   "event": "NFIB small business optimism (Nov); trade balance (Oct)",
    "expected": "n/a",
-   "why": "Small-business plans for hiring and price increases. Relevant to IWM, which just turned Neutral at 277.04."
-  },
-  {
-   "date": "Dec 8",
-   "time": "8:30 ET",
-   "event": "Trade Balance (Oct)",
-   "expected": "n/a",
-   "why": "Feeds into Q4 GDP tracking after Q3's 4.3% growth."
-  },
-  {
-   "date": "Dec 9",
-   "time": "10:00 ET",
-   "event": "Existing Home Sales (Nov)",
-   "expected": "n/a",
-   "why": "The housing market's response to a 10-year yield near 5%. Relevant to the Bullish XLRE trend."
+   "why": "Small-business hiring and price plans matter for IWM (277.45), which turned neutral on Dec 1 and is the index most sensitive to rates."
   },
   {
    "date": "Dec 9",
    "time": "14:00 ET",
-   "event": "FOMC decision, projections & Chair Warsh press conference",
-   "expected": "+25 bp hike to 4.00-4.25% (about 85% priced per CME after the Oct meeting)",
-   "why": "This is the last decision of 2026. The new rate projections and dot plot will show how far hikes go into 2027, which matters for the flattening yield curve, the dollar at highs and the widening junk spreads. The Fed is in its pre-meeting quiet period, so no Fed speakers are scheduled. November CPI follows on Dec 10."
+   "event": "FOMC decision, projections and Warsh press conference",
+   "expected": "25 bp hike to 4.25% upper bound (markets see it as nearly certain)",
+   "why": "The main event. The new dot plot and how hawkish Warsh sounds will decide whether the dollar (at highs) and 5% 10-year yields keep weighing on HYG, GLD, XLRE and the bearish tech complex. Existing home sales come out the same day."
   }
  ],
  "sources": [
   {
-   "url": "https://www.mexc.com/learn/article/fomc-meeting-schedule-2026-every-fed-decision-date-dot-plot-release-and-what-to-expect/1",
-   "title": "FOMC Meeting Schedule 2026\u20132027: Every Fed Date, Decision and Dot Plot"
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-02#update-wp:35300",
+   "title": "Stock Market Today: December 2, 2026"
   },
   {
-   "url": "https://admiralmarkets.com/education/articles/general-trading/market-calendar-2026",
-   "title": "Market Calendar 2026: Fed Meetings, Holidays and Key Events"
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-2-101500264.html",
+   "title": "Stock Market News for Dec 2, 2026"
   },
   {
-   "url": "https://economyandmarkets.org/policy/fed-meeting-schedule",
-   "title": "Fed meeting schedule 2026\u20132027: every FOMC date and what to expect"
+   "url": "https://uk.finance.yahoo.com/news/stock-market-news-dec-2-101500264.html",
+   "title": "Stock Market News for Dec 2, 2026"
   },
   {
-   "url": "https://fedratecalc.com/fomc-meeting-schedule/december-2026/",
-   "title": "Fed Meeting December 2026: FOMC Dates, Time & Decision"
+   "url": "https://www.zacks.com/stock/news/3038308/stock-market-news-for-dec-2-2026",
+   "title": "Stock Market News for Dec 2, 2026 - December 2, 2026 - Zacks.com"
   },
   {
-   "url": "https://www.yxinsights.com/p/fomc-meeting-schedule",
-   "title": "FOMC Meeting Schedule 2026: Next Meeting 8 to 9 December"
+   "url": "https://www.post-gazette.com/business/personal-finance/stock-market-today-december-2-2026-EMOAD6JTZ5O3E5HCH67EHFOCQQ/",
+   "title": "Much of Wall Street rises, but Nvidia\u2019s drop helps keep the U.S. stock market mixed - Pittsburgh Post-Gazette"
   },
   {
-   "url": "https://fedratecalc.com/fomc-meeting-schedule/",
-   "title": "Next Fed Meeting Dec 8\u20139: Countdown & FOMC Schedule 2027"
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/",
+   "title": "Stock Market Today, Dec. 2: Dow Surges While Nasdaq Slides as Investors Flee Tech Stocks"
   },
   {
-   "url": "https://fedgazette.com/fomc-meetings/",
-   "title": "Next FOMC Meeting: Dec 8\u20139, 2026, and the 2026\u201327 Schedule"
+   "url": "https://247wallst.com/investing/2026/12/02/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-4/",
+   "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell - 24/7 Wall St."
   },
   {
-   "url": "https://www.weex.com/learn/articles/december-fomc-meeting-2026-dec-8-9-rate-hike-25-or-50-bps-i6ixftznd22gq8cq0uymsaf2",
-   "title": "December FOMC Meeting 2026: Dec. 8-9 Rate Hike, 25 or 50 Bps?"
+   "url": "https://businessnewsthisweek.com/business/stock-market-today-december-2-2026-sensex-and-nifty-extend-losses-as-investors-remain-cautious/",
+   "title": "Stock Market Today, December 2, 2026: Sensex and Nif"
   },
   {
-   "url": "https://www.weex.com/topics/fomc-meeting-calendar",
-   "title": "FOMC Calendar 2026\u20132027: Next Meeting Date & Time"
+   "url": "https://investrade.com/mid-morning-look-december-02-2026/",
+   "title": "Mid-Morning Look: December 02, 2026 - Investrade"
   },
   {
-   "url": "https://tradingeconomics.com/united-states/government-bond-yield",
-   "title": "US 10 Year Treasury Note Yield - Quote - Chart - Historical Data - News"
+   "url": "https://www.stl.news/stock-market-update-december-2-2026-130-pm-et/",
+   "title": "Stock Market Update"
   }
  ],
- "generated": "2026-12-02 10:01"
+ "generated": "2026-12-02 15:01"
 }
