@@ -1,103 +1,101 @@
 {
- "headline": "Weekly jobless claims fell to 181k, the lowest since May 1969, which supports a near-certain Fed rate hike next Wednesday. Stocks opened lower anyway, as worries that AI could weaken encryption sent bitcoin down as much as 13% and pulled chip and crypto names lower ahead of Nvidia CEO Jensen Huang's testimony to Congress.",
+ "headline": "Strong US data cemented expectations of a Fed rate hike next week. Jobless claims fell to their lowest since 1969, ISM Services beat, the dollar hit a 21-month high and the 10-year yield held above 5%. Meanwhile an AI-security scare hit crypto, chips and software stocks.",
  "highlights": [
-  "Stocks opened lower: the Dow fell about 0.8\u20130.9% and the S&P 500 about 0.7% (about 7,348 at 9:33 ET), while the Russell 2000 rose 0.55%. Bitcoin dropped as much as 13% to about $52,000, Strategy (MSTR) fell about 14% and Coinbase about 10%, while cybersecurity stocks like PANW and NET jumped. On the dashboard, IBIT (29.83) and ETHA (35.40) are both in Bearish trends, and IBIT is only about 2% above its 29.18 buy level. NVDA (149.12, Bearish) fell more than 4% before the open ahead of Huang's second appearance before Congress this week.",
-  "The labor market keeps pointing toward a hike. Claims fell 10k to 181k, the 4-week average is 194k, and October job openings rose to 7.739M against 7.46M expected. Jefferies cautioned that Thanksgiving-week seasonal adjustment makes the claims number hard to trust. ADP private payrolls rose 76k, roughly in line with expectations, and hiring is still slow even though layoffs are rare. The dashboard's October data fit this picture: unemployment 4.1%, payrolls +165k, Q3 GDP 4.3%.",
-  "Fed: all 93 economists in a Reuters poll expect a quarter-point hike to 4.00\u20134.25% on Dec 9. That would be the second hike this year, after the dashboard's Sep 17 move to 4.00% (upper bound). 52 of the 93 expect another hike by around March, and futures price about 60% odds of a January move. Governor Waller has floated a 50 bp hike. The reason is inflation running hot: the dashboard shows October core PCE at 3.3% (prior 3.1%) and headline CPI at 4.1%.",
-  "Rates and the dollar are tightening financial conditions. The 10-year yield is 5.06%, up 12 bps in 20 days, and the 10y\u20132y curve has flattened to 21 bps. The dollar index is at its highs (105.02): UUP (30.02, Bullish) sits right at its 30.03 sell level and FXE (99.81) is Bearish. Junk bonds are still unsettled: HYG (76.32) is Bearish, and spreads are 351 bps, up 11 bps in 20 days. Those three items (dollar, junk spreads, curve) are why the dashboard's market-bottom checklist is stuck at 4/8.",
-  "Defensive and economy-sensitive sectors are holding up while tech lags. On Wednesday XLV rose 1.7% while XLC fell 1.5% and XLK fell 0.9%. On the dashboard, XLV (182.53), XLP, XLU (44.70, just under its 44.80 sell level) and XLRE are Bullish even with yields above 5%, while XLK (165.62), QQQ (668.62) and SPY (736.27) stay Bearish and sit between their buy and sell levels. XLI and XLB turned Bullish today, in line with a strong ISM manufacturing report (55.4, 11th straight month of growth). Salesforce (CRM) fell about 10% at the open.",
-  "Signs of a market low are mixed. VIX is 19.72, having dropped quickly from panic levels (18.38 at Wednesday's close), and 63% of stocks are above their 50-day averages. But only 36.4% of stocks are up today, and there has been no 90% up day since the Nov 19 90% down day. Silver futures rose about 4.7% to $44.80, putting SLV (41.80) and GLD (344.84) close to their sell levels of 42.16 and 346.29."
+  "The data keeps pointing to a hike. Initial jobless claims fell to 181k, against 195k expected. That is the lowest since May 1969. ISM Services rose to 55.8, against 54.5 expected. On top of that, the dashboard shows Q3 GDP at 4.3%, core PCE up to 3.3% from 3.1% and CPI at 4.1%. Markets are pricing a 25 bp hike on Dec 9 as near-certain and a roughly 67% chance of another in January. The Fed is at a 4.00% upper bound after September's hike; at the October hold, Cook and Hammack voted for a hike.",
+  "Rates and the dollar are making it hard for markets to find a bottom. StoneX put the dollar index at a 21-month high of 104.98 this morning. The dashboard has it at 104.99, flagged 'At Highs', and UUP at 30.02 sits right at its 30.03 sell level in a Bullish trend. The 10-year is at 5.06% and the 10y-2y curve is 21 bps and flattening. Treasuries caught a brief safe-haven bid early, with the 2-year down about 7 bps. Even so, the dollar, curve and junk-spread checks are all off, holding the bottom checklist at 4/8 even though VIX (18.88) and its term structure have calmed.",
+  "Risk-off rotated through tech, crypto and financials. An NSA warning on AI-related encryption weaknesses, plus Nvidia CEO Jensen Huang's testimony to Congress over chip exports to China, knocked Bitcoin down as much as 13%. IBIT at 29.02 is barely above its 28.82 buy level, in a Bearish trend. NVDA at 148.84, MSFT at 467.92 and META at 629.21 are all Bearish, and XLK at 166.67 is Bearish too. Salesforce fell about 9% after weak guidance, adding to doubts about software growth.",
+  "Stocks are falling under the surface more than the indexes show. Financials fell about 2% in the morning and small caps about 1%, while the S&P 500 swung between about -0.4% and flat by midday. XLF flipped to Neutral today at 56.47, and JPM, BAC, GS and WFC are all Bearish. IWM at 275.98 is Neutral. SPY at 737.66 stays Bearish, about midway between its 705.95 buy level and 751.86 sell level. On the dashboard, 7 sectors are down and only 44.1% of stocks are up.",
+  "Defensive and real-asset sectors are holding up. Utilities and materials led today. XLU at 44.63 is just under its 44.79 sell level in a Bullish trend, and XLB turned Bullish today. Gold rose about 2.8%: GLD at 344.10 is approaching its 346.06 sell level but is still Bearish, while GDX moved to Neutral today. Healthcare lagged, and JNJ and ABT flipped to Bearish today. High yield is the weak spot. Spreads are at 348 bps, 'Volatile' and up 16 bps in 20 days, and HYG at 76.32 stays Bearish.",
+  "Next week stacks the year's last Fed decision and SEP on Dec 9 right before November CPI on Dec 10. That is the first time since December 2016 that a CPI report has followed a Fed decision in the same week. Friday's payrolls (consensus about 90-92k, unemployment 4.1%) are the last big data point before the Fed goes in. Only a severe miss would likely shake hike expectations, and a strong print would put more pressure on the 5%+ 10-year and the dollar."
  ],
  "releases": [
   {
    "date": "Dec 3",
-   "event": "Initial jobless claims (week ending Nov 28)",
+   "event": "Initial Jobless Claims (week ended Nov 28)",
    "actual": "181k",
-   "expected": "n/a",
-   "prior": "191k (revised from 189k)",
-   "read": "Lowest since May 1969, and the 4-week average is 194k. Layoffs are still very low, which gives the Fed room to hike, though holiday-week seasonal adjustment makes the number less reliable."
+   "expected": "195k",
+   "prior": "191k (revised 189k)",
+   "read": "Much lower than expected and the lowest since May 1969, though Thanksgiving-week seasonal adjustment may have helped. Continuing claims rose 44k to 1.73M. Layoffs are still scarce, which supports a hike."
+  },
+  {
+   "date": "Dec 3",
+   "event": "ISM Services PMI (Nov)",
+   "actual": "55.8",
+   "expected": "54.5",
+   "prior": "54.5",
+   "read": "Beat, up 1.3 points with 15 industries growing. Services momentum is building alongside 4.3% Q3 GDP, and the dollar pushed to fresh cycle highs after the release."
   },
   {
    "date": "Dec 2",
-   "event": "ADP private payrolls (Nov)",
+   "event": "ADP Private Payrolls (Nov)",
    "actual": "+76k",
-   "expected": "80k (Dow Jones: 75k)",
+   "expected": "n/a",
    "prior": "+67k (revised from 86k)",
-   "read": "Roughly in line. Hiring is modest and led by education and health (+40k), and pay is up 3.3% y/y. It doesn't change the Fed outlook ahead of Friday's official jobs report."
-  },
-  {
-   "date": "Dec 1",
-   "event": "ISM Manufacturing PMI (Nov)",
-   "actual": "55.4",
-   "expected": "55.0",
-   "prior": "55.5",
-   "read": "Better than expected: 11th straight month of growth, with new orders up to 56.9 and production down 4.2 points to 54.8. Fits XLI and XLB turning Bullish."
-  },
-  {
-   "date": "Dec 1",
-   "event": "ISM Manufacturing Prices Paid (Nov)",
-   "actual": "70.2",
-   "expected": "72.0",
-   "prior": "75.2",
-   "read": "Cooler than expected and down 5 points, but still very high. ISM cites tariffs and the Iran war as ongoing sources of inflation pressure."
-  },
-  {
-   "date": "Dec 1",
-   "event": "JOLTS job openings (Oct)",
-   "actual": "7.739M",
-   "expected": "7.46M",
-   "prior": "7.525M",
-   "read": "Stronger than expected and the highest in about 2.5 years. Hires were flat at a 3.4% rate, so demand for workers is strong while actual hiring stays slow."
+   "read": "Described as in line to slightly short of expectations. Education and health added 40k; base pay rose 3.3% and job-changers' pay 4.8% y/y. Solid but not hot, so it doesn't change hike expectations."
   }
  ],
  "upcoming": [
   {
-   "date": "Dec 3",
-   "time": "10:00 ET",
-   "event": "ISM Services PMI (Nov)",
-   "expected": "n/a",
-   "why": "Released just as this note was written; the result wasn't available yet. Watch the prices component for signs of services inflation feeding into the Fed's new projections."
-  },
-  {
-   "date": "Dec 3",
-   "time": "n/a",
-   "event": "Nvidia CEO Jensen Huang testifies to Congress",
-   "expected": "n/a",
-   "why": "This is the near-term driver for AI and crypto worries. NVDA (149.12) and XLK (165.62) are Bearish, and IBIT is near its 29.18 buy level."
+   "date": "Dec 4",
+   "time": "08:30 ET",
+   "event": "Nonfarm Payrolls (Nov)",
+   "expected": "92k (FactSet 90k); prior 165k",
+   "why": "The last major data before the Fed. A strong print locks in the hike and could push the 10-year and the dollar index further up. Only a sharp miss would ease pressure on rate-sensitive areas like HYG and QQQ."
   },
   {
    "date": "Dec 4",
    "time": "08:30 ET",
-   "event": "Employment report (Nov): nonfarm payrolls, unemployment rate",
-   "expected": "Payrolls 92k; unemployment n/a",
-   "why": "The last major data point before the Fed meets. A strong number would support pricing for both a December hike and another in January."
+   "event": "Unemployment Rate (Nov)",
+   "expected": "4.1%",
+   "why": "Holding at 4.1% after falling from 4.2% would confirm a tight labor market alongside claims at 181k."
   },
   {
-   "date": "Dec 8\u20139",
-   "time": "Dec 9, 14:00 ET",
-   "event": "FOMC rate decision with new projections",
-   "expected": "+25 bp to 4.00\u20134.25%",
-   "why": "A hike is nearly fully priced in. What matters is the dot plot and any signal of more hikes in 2027, which bears directly on the 5.06% 10-year yield, the dollar near its highs and the Bearish HYG."
+   "date": "Dec 4",
+   "time": "08:30 ET",
+   "event": "Average Hourly Earnings (Nov, m/m / y/y)",
+   "expected": "0.3% / 3.0%",
+   "why": "October's 0.4% was the fastest since January. With core PCE at 3.3%, a hot wage number would add to the case for another hike in January (about 67% priced)."
+  },
+  {
+   "date": "Dec 8",
+   "time": "08:30 ET",
+   "event": "Trade Balance (Oct)",
+   "expected": "n/a",
+   "why": "A smaller release ahead of the Fed. A strong dollar index (104.99) tends to hurt exporters and the trade gap."
+  },
+  {
+   "date": "Dec 9",
+   "time": "14:00 ET",
+   "event": "FOMC Decision, Statement & SEP/Dot Plot (press conference 14:30)",
+   "expected": "+25 bp hike to 4.00%-4.25% (priced as near-certain)",
+   "why": "The dot plot and the Chair's tone on January matter more than the hike itself. A hawkish path would test the flattening curve (21 bps) and SPY's Bearish trend; Fed speakers are in the pre-meeting quiet period until then."
   },
   {
    "date": "Dec 10",
    "time": "08:30 ET",
    "event": "CPI (Nov)",
    "expected": "n/a",
-   "why": "Comes the day after the Fed decision. October CPI was 4.1% and core 2.9%, so another hot print would strengthen the case for a January hike."
+   "why": "Comes the morning after the Fed, with October CPI at 4.1% and core at 2.9%. Another firm print would support a January hike and pressure rate-sensitive ETFs such as XLRE and HYG."
   },
   {
    "date": "Dec 10",
    "time": "08:30 ET",
-   "event": "Initial jobless claims (week ending Dec 5)",
+   "event": "Initial Jobless Claims (week ended Dec 5)",
    "expected": "n/a",
-   "why": "Shows whether the 181k post-Thanksgiving reading holds once holiday seasonal distortions fade."
+   "why": "Shows whether the 181k post-holiday low holds or was a seasonal quirk."
+  },
+  {
+   "date": "Dec 11",
+   "time": "08:30 ET",
+   "event": "Retail Sales (Nov)",
+   "expected": "n/a",
+   "why": "A holiday-season spending check for XLY (Bullish), AMZN, HD and TJX (which flipped to Bearish today)."
   }
  ],
  "sources": [
   {
-   "url": "https://sg.finance.yahoo.com/news/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html",
-   "title": "Stock market today: Dow, S&P 500, Nasdaq drop, crypto plunges amid encryption fears"
+   "url": "https://beinsure.com/news/us-stock-market-dow-jones-sp500-nasdaq-fall-wall-street-forecasts/",
+   "title": "US stock market today: Dow Jones, S&P 500, Nasdaq fall - Wall Street forecasts"
   },
   {
    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-3-081400488.html",
@@ -105,36 +103,36 @@
   },
   {
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html",
-   "title": "Stock market today: Dow, S&P 500, Nasdaq drop, crypto plunges amid encryption fears"
+   "title": "Stock market today: Dow, S&P 500 slip, Nasdaq edges higher amid crypto crash, Nvidia CEO Jensen Huang hearing"
+  },
+  {
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-wall-street-s-ai-trade-takes-a-turn-as-cybersecurity-stocks-surge-and-nvidia-ceo-faces-congress/",
+   "title": "Stock Market Today, Dec. 3: Wall Street's AI Trade Takes a Turn as Cybersecurity Stocks Surge and Nvidia CEO Faces Congress"
   },
   {
    "url": "https://www.zacks.com/stock/news/3039004/stock-market-news-for-dec-3-2026",
    "title": "Stock Market News for Dec 3, 2026 - December 3, 2026 - Zacks.com"
   },
   {
-   "url": "https://aroundprague.cz/en/news/us/stock-market-today",
-   "title": "Stock Market Today: Live Dow, S&P 500 and Nasdaq, Biggest Movers and What's Driving Stocks"
-  },
-  {
-   "url": "https://theopenpress.in/article/stock-market-today-sensex-nifty-december-3-2026-2",
-   "title": "Stock Market Today, December 3, 2026: Sensex Rises 500 Poin\u2026 \u2014 The Open Press"
-  },
-  {
    "url": "https://www.pulsafi.com/market-today",
    "title": "Today's Market Pulse \u2014 December 3, 2026"
   },
   {
-   "url": "https://swingfolio.com/daily/us/2026-12-03/morning",
-   "title": "S&P futures -1.16% as bitcoin hits a two-year low"
+   "url": "https://247wallst.com/investing/2026/12/03/stock-market-today-dow-sp-500-and-nasdaq-in-focus-in-morning-trading/",
+   "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus in Morning Trading - 24/7 Wall St."
+  },
+  {
+   "url": "https://www.stl.news/stock-market-update-december-3-2026-1130-am-et/",
+   "title": "Stock Market Update"
+  },
+  {
+   "url": "https://businessupturn.com/usa/money/us-markets/us-market-today-december-3-dow-jones-tumbles-477-points-after-wall-street-opens-lower/",
+   "title": "US Market today, December 3: Dow Jones tumbles 477 points after Wall Street opens lower \u00b7 Business Upturn"
   },
   {
    "url": "https://finance.yahoo.com/news/stock-market-today-jan-13-175518039.html",
    "title": "stock market today jan 13 175518039"
-  },
-  {
-   "url": "https://www.business-standard.com/amp/markets/news/stock-markets-closed-today-for-christmas-nse-bse-shut-on-dec-25-2025-125122500073_1.html",
-   "title": "Stock markets closed today for Christmas: NSE, BSE shut on Dec 25, 2025"
   }
  ],
- "generated": "2026-12-03 10:01"
+ "generated": "2026-12-03 15:01"
 }
