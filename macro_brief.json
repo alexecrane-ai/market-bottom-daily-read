@@ -1,21 +1,37 @@
 {
- "headline": "Strong US data cemented expectations of a Fed rate hike next week. Jobless claims fell to their lowest since 1969, ISM Services beat, the dollar hit a 21-month high and the 10-year yield held above 5%. Meanwhile an AI-security scare hit crypto, chips and software stocks.",
+ "headline": "November payrolls unexpectedly fell by 6,000 when economists expected a gain, but jobless claims at a 1969 low, strong services data and 5% 10-year yields still leave a quarter-point Fed hike next Wednesday as the base case, and a renewed AI scare is hitting chip stocks.",
  "highlights": [
-  "The data keeps pointing to a hike. Initial jobless claims fell to 181k, against 195k expected. That is the lowest since May 1969. ISM Services rose to 55.8, against 54.5 expected. On top of that, the dashboard shows Q3 GDP at 4.3%, core PCE up to 3.3% from 3.1% and CPI at 4.1%. Markets are pricing a 25 bp hike on Dec 9 as near-certain and a roughly 67% chance of another in January. The Fed is at a 4.00% upper bound after September's hike; at the October hold, Cook and Hammack voted for a hike.",
-  "Rates and the dollar are making it hard for markets to find a bottom. StoneX put the dollar index at a 21-month high of 104.98 this morning. The dashboard has it at 104.99, flagged 'At Highs', and UUP at 30.02 sits right at its 30.03 sell level in a Bullish trend. The 10-year is at 5.06% and the 10y-2y curve is 21 bps and flattening. Treasuries caught a brief safe-haven bid early, with the 2-year down about 7 bps. Even so, the dollar, curve and junk-spread checks are all off, holding the bottom checklist at 4/8 even though VIX (18.88) and its term structure have calmed.",
-  "Risk-off rotated through tech, crypto and financials. An NSA warning on AI-related encryption weaknesses, plus Nvidia CEO Jensen Huang's testimony to Congress over chip exports to China, knocked Bitcoin down as much as 13%. IBIT at 29.02 is barely above its 28.82 buy level, in a Bearish trend. NVDA at 148.84, MSFT at 467.92 and META at 629.21 are all Bearish, and XLK at 166.67 is Bearish too. Salesforce fell about 9% after weak guidance, adding to doubts about software growth.",
-  "Stocks are falling under the surface more than the indexes show. Financials fell about 2% in the morning and small caps about 1%, while the S&P 500 swung between about -0.4% and flat by midday. XLF flipped to Neutral today at 56.47, and JPM, BAC, GS and WFC are all Bearish. IWM at 275.98 is Neutral. SPY at 737.66 stays Bearish, about midway between its 705.95 buy level and 751.86 sell level. On the dashboard, 7 sectors are down and only 44.1% of stocks are up.",
-  "Defensive and real-asset sectors are holding up. Utilities and materials led today. XLU at 44.63 is just under its 44.79 sell level in a Bullish trend, and XLB turned Bullish today. Gold rose about 2.8%: GLD at 344.10 is approaching its 346.06 sell level but is still Bearish, while GDX moved to Neutral today. Healthcare lagged, and JNJ and ABT flipped to Bearish today. High yield is the weak spot. Spreads are at 348 bps, 'Volatile' and up 16 bps in 20 days, and HYG at 76.32 stays Bearish.",
-  "Next week stacks the year's last Fed decision and SEP on Dec 9 right before November CPI on Dec 10. That is the first time since December 2016 that a CPI report has followed a Fed decision in the same week. Friday's payrolls (consensus about 90-92k, unemployment 4.1%) are the last big data point before the Fed goes in. Only a severe miss would likely shake hike expectations, and a strong print would put more pressure on the 5%+ 10-year and the dollar."
+  "The jobs data is split. Nonfarm payrolls fell 6,000 in November against a Dow Jones consensus of +86,000, and government jobs fell 12,000. The average length of unemployment rose to 27.4 weeks, the highest since December 2021. Still, the unemployment rate slipped to 4.0%, and initial jobless claims fell to 181k, the lowest since May 1969. That points to a labor market that is barely hiring but also barely laying off, not one that is breaking down. Just before the jobs report, futures priced about a 90% chance of a quarter-point hike on Dec 9 and about 10% for a half-point. That hike would lift the dashboard's fed funds upper bound from 4.00% to 4.25%.",
+  "Inflation is what keeps the Fed tightening. On the dashboard, October CPI is 4.1% y/y and core PCE, the Fed's main gauge, rose to 3.3% from 3.1%. Q3 GDP grew at a 4.3% annualized pace. The ISM services index beat at 55.8, and new orders hit their highest since 2021. Oil added pressure on Dec 1, when tankers hit mines near the Strait of Hormuz and WTI rose about 4.5% to near $87. Even so, oil stocks have not followed: USO (137.44) and XLE (62.53) are both in bearish trends, each sitting between its buy and sell levels.",
+  "Rates and the dollar are the main headwinds. The 10-year yield is 5.07%, up 16 bps in 20 days, and the 10y-2y curve has flattened to 22 bps. The dollar index is at its highs at 104.84; UUP is bullish at 29.98, just under its 30.06 sell level, while FXE (euro) and GLD (gold) are bearish. High-yield spreads are 348 bps and volatile. HYG is bearish at 76.41, close to its 75.92 buy level, so credit is not yet confirming a bottom.",
+  "The AI trade was hit again this morning. The Wall Street Journal reported that OpenAI ended November at about a $50B annualized revenue run rate, roughly flat over two months and about 20% below internal guidance. NVDA, AMD and MU each fell more than 5% in early trading, and the Nasdaq was down about 1.1% while the Dow held up. On the dashboard, XLK (161.78), QQQ (657.96) and NVDA (139.03) have all been bearish since mid-October. NVDA's buy level is 123.31. AVGO, bearish since Nov 20 at 319.64, reports after the close on Dec 9, the same day as the Fed decision.",
+  "Leadership has moved to defensive and value sectors. XLV, XLP and XLU have been bullish since October. XLF turned bullish Nov 30, XLC on Dec 1, and XLI and XLB on Dec 3. SPY (732.25) has been bearish since Oct 30, and IWM is neutral. Real estate (XLRE) and utilities (XLU) are both bullish even with the 10-year above 5%. That suggests money is moving into safer stocks rather than reacting to rates.",
+  "The market-bottom checklist scores 3 of 8. VIX fell quickly to 20.06, its futures curve is back to normal, and 65% of stocks are above their 50-day averages. Still missing: a 90% up day (the last 90% down day was Nov 19), calmer junk-bond spreads, a falling dollar and a stable yield curve. Next week's CPI (headline consensus 0.0% m/m) and the Fed's new projections could move the rates and dollar signals."
  ],
  "releases": [
   {
+   "date": "Dec 4",
+   "event": "Nonfarm payrolls (Nov)",
+   "actual": "-6k",
+   "expected": "+86k",
+   "prior": "+144k (revised; first reported +165k)",
+   "read": "Big miss and the first decline in a while. Government jobs fell 12k and the average length of unemployment hit 27.4 weeks. Soft enough to make a half-point hike unlikely, but unlikely to stop a quarter-point hike."
+  },
+  {
+   "date": "Dec 4",
+   "event": "Unemployment rate (Nov)",
+   "actual": "4.0%",
+   "expected": "4.1%",
+   "prior": "4.1%",
+   "read": "Better than expected, but partly because the labor force shrank; household employment rose only 22k. Mixed with the payroll miss."
+  },
+  {
    "date": "Dec 3",
-   "event": "Initial Jobless Claims (week ended Nov 28)",
+   "event": "Initial jobless claims (wk ending Nov 28)",
    "actual": "181k",
-   "expected": "195k",
-   "prior": "191k (revised 189k)",
-   "read": "Much lower than expected and the lowest since May 1969, though Thanksgiving-week seasonal adjustment may have helped. Continuing claims rose 44k to 1.73M. Layoffs are still scarce, which supports a hike."
+   "expected": "192k",
+   "prior": "191k",
+   "read": "Lowest since May 1969, though Thanksgiving week distorts the number. Layoffs remain rare. Continuing claims rose 44k to 1.73M, so people who lose jobs are taking longer to find new ones."
   },
   {
    "date": "Dec 3",
@@ -23,116 +39,116 @@
    "actual": "55.8",
    "expected": "54.5",
    "prior": "54.5",
-   "read": "Beat, up 1.3 points with 15 industries growing. Services momentum is building alongside 4.3% Q3 GDP, and the dollar pushed to fresh cycle highs after the release."
-  },
-  {
-   "date": "Dec 2",
-   "event": "ADP Private Payrolls (Nov)",
-   "actual": "+76k",
-   "expected": "n/a",
-   "prior": "+67k (revised from 86k)",
-   "read": "Described as in line to slightly short of expectations. Education and health added 40k; base pay rose 3.3% and job-changers' pay 4.8% y/y. Solid but not hot, so it doesn't change hike expectations."
+   "read": "Strong beat. New orders reached 61.9, the highest since 2021. The prices index eased to 68.5 from 73 but is still high, and the employment index slipped back into contraction. Shows a strong economy that is not adding jobs, which supports a hike."
   }
  ],
  "upcoming": [
   {
-   "date": "Dec 4",
-   "time": "08:30 ET",
-   "event": "Nonfarm Payrolls (Nov)",
-   "expected": "92k (FactSet 90k); prior 165k",
-   "why": "The last major data before the Fed. A strong print locks in the hike and could push the 10-year and the dollar index further up. Only a sharp miss would ease pressure on rate-sensitive areas like HYG and QQQ."
-  },
-  {
-   "date": "Dec 4",
-   "time": "08:30 ET",
-   "event": "Unemployment Rate (Nov)",
-   "expected": "4.1%",
-   "why": "Holding at 4.1% after falling from 4.2% would confirm a tight labor market alongside claims at 181k."
-  },
-  {
-   "date": "Dec 4",
-   "time": "08:30 ET",
-   "event": "Average Hourly Earnings (Nov, m/m / y/y)",
-   "expected": "0.3% / 3.0%",
-   "why": "October's 0.4% was the fastest since January. With core PCE at 3.3%, a hot wage number would add to the case for another hike in January (about 67% priced)."
+   "date": "Dec 7",
+   "time": "11:00 ET",
+   "event": "NY Fed consumer inflation expectations (Nov)",
+   "expected": "n/a",
+   "why": "With headline CPI at 4.1%, any rise in inflation expectations would strengthen the Fed's case for more hikes after December."
   },
   {
    "date": "Dec 8",
-   "time": "08:30 ET",
-   "event": "Trade Balance (Oct)",
+   "time": "8:30 ET",
+   "event": "Trade balance (Oct); Q3 productivity & unit labor costs",
    "expected": "n/a",
-   "why": "A smaller release ahead of the Fed. A strong dollar index (104.99) tends to hurt exporters and the trade gap."
+   "why": "Unit labor costs show whether wages are adding to inflation pressure as the Fed meeting starts."
+  },
+  {
+   "date": "Dec 8",
+   "time": "After close",
+   "event": "Earnings: Synopsys (SNPS), lululemon (LULU); AutoZone (AZO) before open",
+   "expected": "n/a",
+   "why": "Gauges chip-design demand amid the AI scare, and holiday consumer spending for XLY (bullish, 120.59)."
   },
   {
    "date": "Dec 9",
    "time": "14:00 ET",
-   "event": "FOMC Decision, Statement & SEP/Dot Plot (press conference 14:30)",
-   "expected": "+25 bp hike to 4.00%-4.25% (priced as near-certain)",
-   "why": "The dot plot and the Chair's tone on January matter more than the hike itself. A hawkish path would test the flattening curve (21 bps) and SPY's Bearish trend; Fed speakers are in the pre-meeting quiet period until then."
+   "event": "FOMC decision, projections and dot plot (press conference 14:30)",
+   "expected": "+25 bp to 4.00%-4.25% (~90% odds as of Dec 2)",
+   "why": "The hike is mostly priced in. The new projections and the dot plot, which shows officials' rate forecasts, will show whether more hikes are expected in 2027. A hawkish outlook could push the 5.07% 10-year and the dollar, already at highs, further up."
+  },
+  {
+   "date": "Dec 9",
+   "time": "After close",
+   "event": "Earnings: Broadcom (AVGO), Adobe (ADBE)",
+   "expected": "n/a",
+   "why": "AVGO is the main AI test after the OpenAI report. It is bearish at 319.64, between its 295.80 buy level and 350.23 sell level."
   },
   {
    "date": "Dec 10",
-   "time": "08:30 ET",
-   "event": "CPI (Nov)",
-   "expected": "n/a",
-   "why": "Comes the morning after the Fed, with October CPI at 4.1% and core at 2.9%. Another firm print would support a January hike and pressure rate-sensitive ETFs such as XLRE and HYG."
+   "time": "8:30 ET",
+   "event": "CPI (Nov, m/m)",
+   "expected": "0.0%",
+   "prior": "0.4%",
+   "why": "Lower gasoline prices should hold the headline flat, but some forecasters expect another 0.3% core reading. Releasing CPI the day after the Fed decides gives the market an immediate check on the Fed's outlook."
   },
   {
    "date": "Dec 10",
-   "time": "08:30 ET",
-   "event": "Initial Jobless Claims (week ended Dec 5)",
+   "time": "8:30 ET",
+   "event": "Initial jobless claims (wk ending Dec 5)",
    "expected": "n/a",
-   "why": "Shows whether the 181k post-holiday low holds or was a seasonal quirk."
+   "why": "Shows whether last week's 181k (lowest since 1969) was just a holiday distortion."
+  },
+  {
+   "date": "Dec 10",
+   "time": "After close",
+   "event": "Earnings: Costco (COST)",
+   "expected": "EPS $5.02",
+   "why": "Read on consumer spending. COST is bullish at 1108.83, just under its 1115.86 sell level."
   },
   {
    "date": "Dec 11",
-   "time": "08:30 ET",
-   "event": "Retail Sales (Nov)",
+   "time": "n/a",
+   "event": "Retail sales (Nov)",
    "expected": "n/a",
-   "why": "A holiday-season spending check for XLY (Bullish), AMZN, HD and TJX (which flipped to Bearish today)."
+   "why": "Shows whether consumers kept spending through the holiday season despite slow hiring. Matters for XLY and the Q4 growth picture."
   }
  ],
  "sources": [
   {
-   "url": "https://beinsure.com/news/us-stock-market-dow-jones-sp500-nasdaq-fall-wall-street-forecasts/",
-   "title": "US stock market today: Dow Jones, S&P 500, Nasdaq fall - Wall Street forecasts"
+   "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "title": "Jobs report November 2026: Payrolls drop 6,000, unemployment 4%"
   },
   {
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-3-081400488.html",
-   "title": "Stock Market News for Dec 3, 2026"
+   "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+   "title": "Employment Situation News Release - 2026 M11 Results"
   },
   {
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html",
-   "title": "Stock market today: Dow, S&P 500 slip, Nasdaq edges higher amid crypto crash, Nvidia CEO Jensen Huang hearing"
+   "url": "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04",
+   "title": "Employers lost 6,000 jobs in November, short of the 80,000 forecast"
   },
   {
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-wall-street-s-ai-trade-takes-a-turn-as-cybersecurity-stocks-surge-and-nvidia-ceo-faces-congress/",
-   "title": "Stock Market Today, Dec. 3: Wall Street's AI Trade Takes a Turn as Cybersecurity Stocks Surge and Nvidia CEO Faces Congress"
+   "url": "https://traders4traders.com/blog/us-jobs-report-december-2026-nfp-fed-risk",
+   "title": "US Jobs Report, 4 December 2026: The Print Before the Fed"
   },
   {
-   "url": "https://www.zacks.com/stock/news/3039004/stock-market-news-for-dec-3-2026",
-   "title": "Stock Market News for Dec 3, 2026 - December 3, 2026 - Zacks.com"
+   "url": "https://thebostonreport.com/2026/12/04/november-2026-jobs-report-payrolls-fall-unemployment-4-percent",
+   "title": "U.S. Lost 6,000 Jobs in Nov."
   },
   {
-   "url": "https://www.pulsafi.com/market-today",
-   "title": "Today's Market Pulse \u2014 December 3, 2026"
+   "url": "https://trendandticker.com/news/markets/capital-markets/2026-12-04/november-jobs-report-payrolls-fall-6000-revisions",
+   "title": "November jobs report shows payrolls fell by 6,000"
   },
   {
-   "url": "https://247wallst.com/investing/2026/12/03/stock-market-today-dow-sp-500-and-nasdaq-in-focus-in-morning-trading/",
-   "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus in Morning Trading - 24/7 Wall St."
+   "url": "https://thisnewsroom.com/november-jobs-report-payrolls-fall-6000/",
+   "title": "November Jobs Report: U.S. Lost 6,000 Jobs, Fed Squeezed"
   },
   {
-   "url": "https://www.stl.news/stock-market-update-december-3-2026-1130-am-et/",
-   "title": "Stock Market Update"
+   "url": "https://www.stocktitan.net/articles/november-2026-jobs-report",
+   "title": "Jobs Report Today Shows 6,000 Jobs Lost, With Pay Growth Below the Latest Inflation Rate"
   },
   {
-   "url": "https://businessupturn.com/usa/money/us-markets/us-market-today-december-3-dow-jones-tumbles-477-points-after-wall-street-opens-lower/",
-   "title": "US Market today, December 3: Dow Jones tumbles 477 points after Wall Street opens lower \u00b7 Business Upturn"
+   "url": "https://snjtoday.com/november-jobs-report-payrolls-fall/",
+   "title": "Jobs Report Shows US Lost 6,000 Jobs in November"
   },
   {
-   "url": "https://finance.yahoo.com/news/stock-market-today-jan-13-175518039.html",
-   "title": "stock market today jan 13 175518039"
+   "url": "https://sg.finance.yahoo.com/news/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+   "title": "Stock market today: Dow, S&P 500, Nasdaq mixed as OpenAI report revives AI fears, soft jobs report surprises"
   }
  ],
- "generated": "2026-12-03 15:01"
+ "generated": "2026-12-04 10:00"
 }
