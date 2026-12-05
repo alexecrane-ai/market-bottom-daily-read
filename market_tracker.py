@@ -73,12 +73,15 @@ CURVE_MOVE_BPS = 10        # 10y-2y change over 20 days that counts as flattenin
 RATES_STABLE_BPS = 25      # 10y yield moving less than this over 20 days = stabilizing
 RALLY_PCT = 1.0            # intraday move vs prior close that counts as a big rally/drop
 WASHOUT_PCT = 20           # under this % of stocks above their 50-day average = washed out
-# Trend ranges, calibrated to a published buy/sell-level sheet (Nov 24, 2026 closes):
-TREND_FAST, TREND_SLOW = 10, 30   # EMA crossover sets bullish/bearish
-RANGE_EMA = 5              # trade range is anchored on this EMA ...
-RANGE_ATR = 10             # ... and scaled by this many days' average daily range (ATR)
-RANGE_BUY_MULT = 1.71      # buy level = EMA - this x ATR
-RANGE_SELL_MULT = 1.04     # sell level = EMA + this x ATR
+# Trend ranges, calibrated to two published buy/sell-level sheets (Nov 24 and Dec 3, 2026 closes):
+TREND_FAST, TREND_SLOW = 5, 50    # EMA crossover sets the trend ...
+TREND_CONFIRM = 3          # ... once it has held this many days
+NEUTRAL_BAND = 0.04        # neutral when price is this far past the slow EMA against the trend
+YOUNG_TREND_DAYS = 3       # a new uptrend shows as neutral this many days before turning bullish
+RANGE_EMA = 3              # trade range is anchored on this EMA ...
+RANGE_ATR = 14             # ... and scaled by this many days' average daily range (ATR)
+RANGE_BUY_MULT = 1.37      # buy level = EMA - this x ATR
+RANGE_SELL_MULT = 1.12     # sell level = EMA + this x ATR
 RANGE_NEAR = 0.25          # within this share of the range from an end = "near" that level
 
 
@@ -503,21 +506,46 @@ def trend_row(sym, name, df):
     buy = mid - RANGE_BUY_MULT * atr
     sell = mid + RANGE_SELL_MULT * atr
 
-    fast = c.ewm(span=TREND_FAST, adjust=False).mean()
-    slow = c.ewm(span=TREND_SLOW, adjust=False).mean()
-    up = fast > slow
-    state = pd.Series("Bearish", index=c.index)
-    state[up] = "Bullish"
-    state[(up & (c < slow)) | (~up & (c > slow))] = "Neutral"   # price crossed back against the trend
-    state, trend = state.iloc[TREND_SLOW * 2:], up.iloc[TREND_SLOW * 2:]   # EMAs need time to settle
-    # A trend signal dates from the crossover; a neutral one from when it turned neutral.
-    run = state if state.iloc[-1] == "Neutral" else trend
+    fast = c.ewm(span=TREND_FAST, adjust=False).mean().values
+    slow = c.ewm(span=TREND_SLOW, adjust=False).mean().values
+    px = c.values
+    # Walk forward: the trend flips only after TREND_CONFIRM days on the other side; a symbol is
+    # neutral while the price is well past the slow EMA against the trend, or in a brand-new uptrend.
+    # "Side" is up for Bullish / Neutral-turning-up, down for Bearish / Neutral-turning-down; a trend
+    # signal dates from when its side began (so Neutral up -> Bullish keeps the earlier date).
+    states, sides = [], []
+    up, cnt, flip = None, 0, -10 ** 6
+    for i in range(len(px)):
+        raw = fast[i] > slow[i]
+        if up is None:
+            up = raw
+        elif raw != up:
+            cnt += 1
+            if cnt >= TREND_CONFIRM:
+                up, cnt, flip = raw, 0, i
+        else:
+            cnt = 0
+        if up:
+            if px[i] < slow[i] * (1 - NEUTRAL_BAND):
+                st, sd = "Neutral", "down"
+            elif i - flip < YOUNG_TREND_DAYS:
+                st, sd = "Neutral", "up"
+            else:
+                st, sd = "Bullish", "up"
+        else:
+            st, sd = ("Neutral", "up") if px[i] > slow[i] * (1 + NEUTRAL_BAND) else ("Bearish", "down")
+        states.append(st)
+        sides.append(sd)
+    warm = TREND_SLOW * 2                     # EMAs need time to settle
+    state = pd.Series(states, index=c.index).iloc[warm:]
+    side = pd.Series(sides, index=c.index).iloc[warm:]
+    run = (state + side) if state.iloc[-1] == "Neutral" else side
     start = run.index[run.ne(run.shift())][-1]
     since_start = run.index[0] == start      # no flip in the data we have
     sig_price = float(c.loc[start])
     return {"sym": sym.replace("-", "."), "name": name, "price": price, "buy": buy, "sell": sell,
             "upside": (sell / price - 1) * 100, "downside": (buy / price - 1) * 100,
-            "signal": state.iloc[-1], "rising": not bool(up.iloc[-1]),
+            "signal": state.iloc[-1], "rising": side.iloc[-1] == "up",
             "sig_date": start, "sig_old": since_start, "sig_price": sig_price,
             "sig_perf": (price / sig_price - 1) * 100,
             "days": (c.index[-1] - start).days, "date": c.index[-1],
@@ -1002,9 +1030,10 @@ Calm = swing size below the {HY_CALM_PCTILE}th percentile with little widening.
 <b>Yield curve:</b> 10-year minus 2-year Treasury yield from FRED (one business day behind). Flattening/steepening = {CURVE_MOVE_BPS}+ bps move in 20 days; rates stable = 10-year moved less than {RATES_STABLE_BPS} bps in 20 days.
 <b>Trend ranges:</b> buy level = {RANGE_EMA}-day exponential average minus {RANGE_BUY_MULT}× the {RANGE_ATR}-day average daily range (ATR);
 sell level = the same average plus {RANGE_SELL_MULT}× that range. Upside/downside = distance from today's price to the sell/buy level.
-Bullish/bearish = the {TREND_FAST}-day exponential average above/below the {TREND_SLOW}-day; neutral = the price has crossed back over the
-{TREND_SLOW}-day against the trend (↑ in a downtrend, yellow; ↓ in an uptrend, orange). These formulas were fitted to a published buy/sell-level
-sheet for Nov 24, 2026: most levels within about 1%, trend direction on 40 of 41 symbols. Signal date/price = the close when the current signal began; days are calendar days.
+Bullish/bearish = the {TREND_FAST}-day exponential average above/below the {TREND_SLOW}-day for at least {TREND_CONFIRM} days.
+Neutral = the price is more than {NEUTRAL_BAND:.0%} past the {TREND_SLOW}-day against the trend (↑ in a downtrend, yellow; ↓ in an uptrend, orange),
+or an uptrend is under {YOUNG_TREND_DAYS} days old (↑). Fitted to published buy/sell-level sheets for Nov 24 and Dec 3, 2026:
+trend signal on 80 of 84, buy/sell levels within about 0.5–0.7% (median). Signal date/price = the close when the current signal began; days are calendar days.
 Read = near buy/sell when the price is within {RANGE_NEAR:.0%} of the range from that end.
 In the VIX and spread tables, red means rising (more stress) and green means falling.
 Not investment advice.
