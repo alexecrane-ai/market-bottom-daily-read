@@ -131,7 +131,7 @@ def ask_claude(context):
     user = (f"Today is {now:%A, %B %-d, %Y}, {now:%-I:%M %p} New York time.\n\n"
             f"Dashboard readings:\n{json.dumps(context, default=str)}")
     messages = [{"role": "user", "content": user}]
-    tools = [{"type": "web_search_20260209", "name": "web_search", "max_uses": 10}]
+    tools = [{"type": "web_search_20260209", "name": "web_search", "max_uses": 20}]
     sources = {}
     for _ in range(5):   # resume if the server-side search loop pauses
         resp = client.beta.messages.create(
