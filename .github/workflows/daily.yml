@@ -1,12 +1,9 @@
 name: Market Bottom Daily Read
 
 on:
-  schedule:
-    # Weekdays, 10am and 3pm New York time. Cron is in UTC and GitHub's timer can be late
-    # or skip, so it wakes at :05, :25 and :45 across the summer and winter UTC hours.
-    # .github/gate.sh runs the first wake-up in each window and skips the rest.
-    - cron: "5,25,45 14,15,16,19,20,21 * * 1-5"
-  workflow_dispatch:          # "Run workflow" button (works from the GitHub mobile app)
+  # On request only: the "Run workflow" button (works from the GitHub mobile app).
+  # No timed schedule. To bring one back, see git history for the cron lines.
+  workflow_dispatch:
 
 permissions:
   contents: write

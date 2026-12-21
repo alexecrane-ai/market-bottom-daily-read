@@ -11,8 +11,8 @@ A twice-daily read on market-bottom signals, summed up in a 8-point **bottom che
 
 **Report:** https://alexecrane-ai.github.io/market-bottom-daily-read/
 
-Runs automatically at 10:00am and 3:00pm New York time, Monday to Friday (GitHub Actions).
-To refresh on demand, open **Actions → Market Bottom Daily Read → Run workflow** (also works in the GitHub mobile app).
+Runs on request only.
+To refresh, open **Actions → Market Bottom Daily Read → Run workflow** (also works in the GitHub mobile app).
 
 Run it locally: `python3 market_tracker.py` (needs pandas). Thresholds are at the top of the script.
 
