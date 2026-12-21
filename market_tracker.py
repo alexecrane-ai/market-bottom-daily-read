@@ -125,9 +125,18 @@ def yahoo_daily(symbol, rng="1y"):
 
 def fred_series(series_id):
     start = (datetime.now() - pd.Timedelta(days=900)).strftime("%Y-%m-%d")
-    text = http_get(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series_id}&cosd={start}",
-                    ua="curl/8.7.1")
-    df = pd.read_csv(io.StringIO(text))
+    key = os.environ.get("FRED_API_KEY", "").strip()
+    if key:
+        # Official FRED API (free key). The fredgraph.csv download below started
+        # refusing automated requests in December 2026.
+        data = json.loads(http_get(
+            "https://api.stlouisfed.org/fred/series/observations"
+            f"?series_id={series_id}&observation_start={start}&file_type=json&api_key={key}"))
+        df = pd.DataFrame(data["observations"])[["date", "value"]]
+    else:
+        text = http_get(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series_id}&cosd={start}",
+                        ua="curl/8.7.1")
+        df = pd.read_csv(io.StringIO(text))
     df.columns = ["date", "value"]
     df["date"] = pd.to_datetime(df["date"])
     df["value"] = pd.to_numeric(df["value"], errors="coerce")

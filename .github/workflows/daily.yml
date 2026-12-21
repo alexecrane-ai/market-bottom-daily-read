@@ -46,6 +46,7 @@ jobs:
         if: steps.gate.outputs.run == 'true'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # optional: turns on news highlights
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}             # free key from fredaccount.stlouisfed.org
         run: |
           pip install --quiet pandas anthropic
           python market_tracker.py
