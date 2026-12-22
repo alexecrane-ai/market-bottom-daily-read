@@ -1,143 +1,152 @@
 {
- "headline": "Chip stocks are dragging the market lower this morning after Congress passed a sweeping bill restricting AI chip exports to China, and traders are waiting on Wednesday's November PCE inflation report, the first big inflation reading since the Fed raised rates on Dec 9.",
+ "headline": "Chip stocks are leading the market lower after Congress sent President Trump a bill tightening chip exports to China, while a sharp drop in consumer confidence and a 10-year yield back above 5% add to the strain ahead of tomorrow's PCE and final Q3 GDP reports.",
  "highlights": [
-  "Tech is under pressure. Congress passed a bill tightening chip exports to China, which ends a four-day rally that had been led by AI stocks. Nvidia fell nearly 5% and AMD fell 7% at the open, and the Nasdaq Composite opened about 1.1% lower while the S&P 500 fell 0.5%. On the dashboard, AMD turned Bearish today at 466.56, with its buy level at 437.21. NVDA (135.99) has been Bearish since Oct 20, and QQQ (666.85) and XLK (164.05) remain Bearish. AVGO is the only Bullish name in the tech list, and MU turned Neutral yesterday.",
-  "The Fed is still raising rates. On Dec 9 it voted 12-0 to lift the target range to 4.00%\u20134.25%, which the dashboard shows as an upper bound of 4.25%. Officials projected two more hikes in 2027, with a median rate of 4.6% at the end of 2027. The 10-year yield climbed back above 5% (5.011% on Dec 21), while the dashboard reads 4.98% with the 10y-2y curve at 16 bps. That backdrop fits Bearish trends in XLU (43.02) and the bank names JPM and BAC, and a firm dollar: UUP is Bullish at 29.66 and the dollar index is 106.08. XLRE (44.04) is an exception, still Bullish.",
-  "The economy is sending mixed signals. Payrolls fell 6k in November against a +86k consensus, and the Chicago Fed activity index slipped to -0.15 in November, its weakest reading in a year. On the other side, Q3 GDP was revised up to 4.3%, and jobless claims fell to 181k, matching the lowest since the 1960s, though state cyberattacks may have distorted that number. Retail sales were flat in November, while control-group sales rose 0.7%. The dashboard shows XLY (117.46) and XLI (165.91), both Bearish since Dec 14, which fits a slowing-growth story more than a boom.",
-  "Inflation is easing at the headline level but not underneath. November CPI fell to 3.7% from 4.1% as gasoline prices dropped, but core CPI stayed at 2.9%, and core producer prices rose 0.4% against a 0.2% forecast. For Wednesday, the consensus has core PCE up 0.2% on the month and 3.3% on the year. Forecasts are split between 3.2% and 3.3%, and one preview argues a monthly reading of 0.4% or more would make a January hike close to certain. Oil remains a pressure point: Brent is around $90.6\u2013$92.9 and WTI around $81.6\u2013$83.1. USO (142.16) and XLE (61.45) sit just below their sell levels of 143.53 and 62.02.",
-  "The dashboard's market-bottom checklist is at 4 of 8. VIX is 17.55, the VIX futures curve is back to normal (0.87), junk-bond spreads are at 365 bps and 11 bps tighter over 20 days, and buyers showed up with a reversal on Dec 09. Still missing: a 90% up day, broad participation (only 40% of stocks are above their 50-day average), a weaker dollar and steady rates. SPY (726.59) remains Bearish, between its buy level of 709.01 and sell level of 739.06. The S&P 500 closed Monday at 7,349.16, 6.3% below its high, and the Nasdaq Composite is 9.8% off its peak, which counts as a correction. HYG (76.08) is just under its sell level of 76.35."
+  "Chip stocks are carrying the selloff. At midday the S&P 500 was down 0.8% near 7,289 and the Nasdaq-100 was down 2.0%. The Philadelphia Semiconductor Index fell 5.8%, Marvell about 9% and Nvidia about 4.4% after Congress passed the China chip-export bill. The drop came right after the S&P's best three-day run since April 2025. On the dashboard, NVDA (135.14) has been bearish since Oct 20 and sits above its 126.34 buy level, AMD (470.55) turned bearish today, and XLK (164.23) and QQQ (667.22) remain bearish, between their buy and sell levels. AVGO (387.79) is still bullish.",
+  "Consumer confidence fell sharply. The Conference Board index dropped 10.2 points to 92.2, against roughly 102 expected. The expectations part fell to 73.8, below the 80 level the Conference Board links to recession risk. Combined with November's -6k payrolls, this fits the dashboard's bearish trends in XLY (117.88, since Dec 14) and in WMT and COST (since Dec 18). Jobless claims at 181k look strong, but a claims-system shutdown in Connecticut may be holding them down.",
+  "Rates and the dollar are still a headwind. The Fed raised rates unanimously on Dec 9 to 4.00%\u20134.25%, and officials' projections show two more hikes in 2027. The 10-year yield is back near 5.01%\u20135.02%, up from the dashboard's 4.98% reading and a 4.84% low on Dec 15. The dashboard shows a flattening curve at 16 bps and the dollar index at highs (106.1), with UUP bullish. Utilities (XLU 42.99) and gold (GLD 329.25) are bearish. Real estate (XLRE 44.15) is the exception: still bullish and just under its 44.76 sell level.",
+  "Oil is the counterweight. Brent was about $92.94 early today, up $2.01 on attacks on shipping in the Strait of Hormuz, and roughly 50% above a year ago. Energy is the best-performing sector today. USO (142.54) is just below its 143.79 sell level and XLE (61.49) is close to its 62.05 sell level, with XOM and CVX also near theirs. All of them are still in bearish trends. Higher oil also works against the energy-driven easing in headline inflation.",
+  "Inflation is easing slowly, with no clear break yet. November CPI fell 0.1% on the month, for 3.7% over the year, as expected, and core CPI rose 0.2% against 0.3% expected. Tomorrow's core PCE is expected at 0.2% for the month and 3.2% for the year, down from the dashboard's October reading of 3.3%. Final Q3 GDP is expected at 4.3%. Even so, the Fed is projecting more hikes, which keeps pressure on rate-sensitive groups.",
+  "Signs of a market bottom are mixed, with 4 of 8 checklist signals on. The VIX is calm at 17.57, and the dashboard's junk-bond spread is normal at 357 bps. Still, only 40% of stocks are above their 50-day averages, and there has been no day with 90% of stocks rising since the 90% down day on Dec 10. Doug Kass flagged credit spreads widening this morning, and HYG (76.08) is just above its 75.81 buy level. Bitcoin is down 46% since the end of September, and IBIT is bearish."
  ],
  "releases": [
   {
-   "date": "Dec 21",
-   "event": "Chicago Fed National Activity Index (Nov)",
-   "actual": "-0.15",
-   "expected": "n/a",
-   "prior": "0.00",
-   "read": "Weakest reading in a year; the 3-month average slipped to -0.05 and production was a drag (industrial production -0.1%). It shows cooling activity just as the Fed signals more hikes, consistent with Bearish XLI and XLB on the dashboard."
+   "date": "Dec 22",
+   "event": "Conference Board Consumer Confidence (Dec)",
+   "actual": "92.2",
+   "expected": "102.0",
+   "prior": "102.4",
+   "read": "Big miss. The expectations index fell to 73.8, below the 80 recession-warning level, and consumers' view of the job market weakened. This points to a softer consumer, which fits the bearish trends in XLY and the staples stocks."
+  },
+  {
+   "date": "Dec 22",
+   "event": "Richmond Fed Manufacturing Index (Dec)",
+   "actual": "4",
+   "expected": "4",
+   "prior": "3",
+   "read": "In line and roughly flat. Shipments and hiring improved, new orders slipped to -3, and growth in prices paid slowed noticeably, a small plus for the inflation outlook."
   },
   {
    "date": "Dec 17",
-   "event": "Initial jobless claims (wk ending Dec 12)",
+   "event": "Initial Jobless Claims (week of Dec 12)",
    "actual": "181k",
-   "expected": "195k",
+   "expected": "194k",
    "prior": "195k",
-   "read": "Far below expectations and matching the lowest since the 1960s, though state cyberattack disruptions may have distorted it; continuing claims rose to 1.68M. Layoffs are very low on paper, which keeps the Fed focused on inflation."
-  },
-  {
-   "date": "Dec 16",
-   "event": "Retail sales (Nov, m/m)",
-   "actual": "0.0%",
-   "expected": "0.0%",
-   "prior": "0.3%",
-   "read": "Headline in line, but control-group sales rose 0.7% for a fourth straight gain. Consumers are holding up better than the headline suggests, yet XLY (117.46) and HD/TJX stay Bearish."
-  },
-  {
-   "date": "Dec 15",
-   "event": "PPI final demand (Nov, m/m)",
-   "actual": "-0.1%",
-   "expected": "-0.1%",
-   "prior": "0.1% (revised)",
-   "read": "Headline in line because energy fell 6.8%, but core producer prices rose 0.4% against a 0.2% forecast and are up 4.9% y/y (headline 5.7% y/y, from 6.3%). Hot pipeline costs raise the risk for Wednesday's core PCE."
+   "read": "Better than expected. The four-week average of 187k is the lowest since 1969. The Connecticut claims-system shutdown may be holding filings down, so expect a rebound. Continuing claims rose to 1.683M."
   },
   {
    "date": "Dec 10",
-   "event": "CPI (Nov, y/y)",
-   "actual": "3.7%",
-   "expected": "3.7%",
-   "prior": "4.1%",
-   "read": "In line; CPI fell 0.1% on the month as gasoline dropped, while core CPI stayed at 2.9% (dashboard). Relief came from energy rather than from underlying inflation."
+   "event": "CPI (Nov, m/m)",
+   "actual": "-0.1%",
+   "expected": "-0.1%",
+   "prior": "0.4%",
+   "read": "In line, at 3.7% over the year. Lower energy prices drove the monthly drop. Inflation is still well above the Fed's 2% target."
+  },
+  {
+   "date": "Dec 10",
+   "event": "Core CPI (Nov, m/m)",
+   "actual": "0.2%",
+   "expected": "0.3%",
+   "prior": "n/a",
+   "read": "Slightly cooler than expected, at 2.9% over the year, which matched forecasts. Goods prices are still sticky."
+  },
+  {
+   "date": "Dec 9",
+   "event": "FOMC rate decision",
+   "actual": "4.00%\u20134.25%",
+   "expected": "4.00%\u20134.25%",
+   "prior": "3.75%\u20134.00%",
+   "read": "A unanimous 25 bp hike, the Fed's second this year. Officials' projections show two more hikes in 2027. This supports the strong dollar and keeps the 10-year near 5%."
   },
   {
    "date": "Dec 4",
-   "event": "Nonfarm payrolls (Nov)",
+   "event": "Nonfarm Payrolls (Nov)",
    "actual": "-6k",
-   "expected": "+86k",
-   "prior": "+144k (revised)",
-   "read": "A big miss and the third monthly decline of 2026. Unemployment still fell to 4.0% from 4.1%, so the labor market looks soft but not collapsing, and that didn't stop the Fed from hiking on Dec 9."
+   "expected": "+90k",
+   "prior": "+144k",
+   "read": "Big miss. September and October were revised down by a combined 78k. Unemployment fell to 4.0% (4.2% expected) mainly because fewer people were in the labor force. Wages rose 3.0% over the year."
   }
  ],
  "upcoming": [
   {
    "date": "Dec 22",
-   "time": "10:00 ET",
-   "event": "Conference Board Consumer Confidence (Dec)",
-   "expected": "101.5\u2013102.0 (prior 103.3)",
-   "why": "Due at 10:00 ET; the actual reading wasn't in any source checked. A drop would add to the soft-growth evidence alongside Bearish XLY and XLP."
-  },
-  {
-   "date": "Dec 22",
-   "time": "13:00 ET",
-   "event": "20-year Treasury bond auction (reopening)",
+   "time": "n/a",
+   "event": "Earnings: Paychex (PAYX), KB Home (KBH)",
    "expected": "n/a",
-   "why": "Weak demand with the 10-year near 5% would add pressure on rate-sensitive groups such as XLU and XLRE and on the bank names already Bearish (JPM, BAC, WFC)."
+   "why": "Paychex is a read on small-business hiring after weak payrolls. KB Home shows how housing demand is holding up with a 5% 10-year yield."
   },
   {
    "date": "Dec 23",
    "time": "08:30 ET",
-   "event": "Core PCE price index (Nov)",
-   "expected": "0.2% m/m; 3.3% y/y (forecasts split 3.2\u20133.3%)",
-   "why": "The Fed's preferred inflation gauge and the first reading since the Dec 9 hike. A 0.4% or higher monthly reading would make a January hike close to certain; a soft one could ease pressure on yields and the dollar (UUP Bullish)."
+   "event": "Core PCE (Nov, m/m; y/y)",
+   "expected": "0.2%; 3.2%",
+   "why": "The Fed's preferred inflation gauge. A reading of 3.2% would be down from October's 3.3%. A hotter print would back the Fed's 2027 hike plans and add pressure on yields, which already sit above 5%."
   },
   {
    "date": "Dec 23",
    "time": "08:30 ET",
-   "event": "Headline PCE price index (Nov, y/y)",
-   "expected": "~3.7% (prior 3.8%), roughly flat m/m",
-   "why": "Cheaper gasoline should pull the headline lower; the gap between headline and core is the story to watch."
+   "event": "Headline PCE (Nov, m/m)",
+   "expected": "0.0%",
+   "why": "Expected to be flat because of lower energy prices, but Brent's jump back above $90 threatens that relief in December."
   },
   {
    "date": "Dec 23",
    "time": "08:30 ET",
-   "event": "Personal income & spending (Nov)",
-   "expected": "0.3% / 0.3%",
-   "why": "Strong November control-group retail sales point to upside risk for spending, which would support the case that growth can absorb further Fed hikes."
+   "event": "Real GDP, third estimate (Q3, q/q annualized)",
+   "expected": "4.3%",
+   "why": "This is the final revision, so it usually moves markets less. It confirms strong growth over the summer, unlike the soft signals from the November jobs report and today's confidence survey."
   },
   {
    "date": "Dec 23",
    "time": "08:30 ET",
-   "event": "Q3 GDP, third estimate (annualized)",
-   "expected": "4.3% (no published consensus; second estimate used as reference)",
-   "why": "Confirms whether Q3 was as strong as estimated; matters less than PCE but shapes the 'economy can handle more hikes' argument."
+   "event": "Durable Goods Orders (Nov, m/m)",
+   "expected": "n/a",
+   "why": "October's prior was 0.2%. A read on business investment, relevant to the industrials (XLI, bearish since Dec 14)."
+  },
+  {
+   "date": "Dec 23",
+   "time": "08:30 ET",
+   "event": "Initial Jobless Claims (week of Dec 19), released a day early",
+   "expected": "190k",
+   "why": "Watch the four-week average. Holiday timing and the Connecticut claims-system outage may distort the weekly number."
   },
   {
    "date": "Dec 23",
    "time": "10:00 ET",
-   "event": "New home sales (Nov)",
-   "expected": "n/a",
-   "why": "Housing is the sector most exposed to mortgage rates with the 10-year near 5%; relevant to HD (Bearish) and the dashboard's Bullish XLRE."
+   "event": "New Home Sales (Nov, annualized)",
+   "expected": "655k",
+   "why": "Expected to fall from 701k, which would add to signs of housing weakness at a 5% 10-year yield. Relevant to HD (bearish) and XLRE."
   },
   {
    "date": "Dec 24",
-   "time": "08:30 ET",
-   "event": "Initial jobless claims (wk ending Dec 19)",
+   "time": "13:00 ET",
+   "event": "Early market close (Christmas Eve)",
    "expected": "n/a",
-   "why": "Shows whether the 181k reading was distorted by the state cyberattacks; claims staying under 200k would keep the labor-market data from pushing back on the Fed's hikes."
+   "why": "Thin holiday trading can exaggerate moves around the dashboard's buy and sell levels."
   },
   {
    "date": "Dec 25",
-   "time": "All day",
-   "event": "Christmas Day: US markets closed",
+   "time": "n/a",
+   "event": "US markets closed (Christmas)",
    "expected": "n/a",
-   "why": "Thin holiday trading around the PCE report can make a small miss move prices more than usual."
+   "why": "Holiday. I could not confirm Fed speakers or the Dec 28\u201329 release schedule in today's sources."
   }
  ],
  "sources": [
   {
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-22-105700499.html",
-   "title": "Stock Market News for Dec 22, 2026"
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-22",
+   "title": "Stock Market Today: December 22, 2026"
   },
   {
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html",
-   "title": "Stock market today: Dow, S&P 500, and Nasdaq slip as chip stock rally pauses"
+   "url": "https://www.zacks.com/stock/news/3048655/stock-market-news-for-dec-22-2026",
+   "title": "Stock Market News for Dec 22, 2026 - December 22, 2026 - Zacks.com"
   },
   {
-   "url": "https://www.analystmarkets.com/reports/daily/",
-   "title": "Daily Market Report \u2014 December 22, 2026"
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street/",
+   "title": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street"
   },
   {
-   "url": "https://en.oninvest.com/article/u-s-stocks-fell-for-the-first-time-after-four-days-of-gains-congress-dealt-a-blow-to-chipmakers",
-   "title": "U.S. markets opened today, December 22, 2026: The S&P 500 and Nasdaq Composite indices fell, and chipmaker stocks are declining following the passage of a law on export controls to China"
+   "url": "https://investrade.com/mid-morning-look-december-22-2026/",
+   "title": "Mid-Morning Look: December 22, 2026 - Investrade"
   },
   {
    "url": "https://investrade.com/morning-preview-december-22-2026/",
@@ -152,17 +161,17 @@
    "title": "Stock Market Today Update"
   },
   {
+   "url": "https://whistlebuzz.com/world/2026/12/22/stock-market-today-live-updates-211/",
+   "title": "Stock Market Today: Live Updates"
+  },
+  {
    "url": "https://finance.yahoo.com/news/stock-market-today-jan-13-175518039.html",
    "title": "stock market today jan 13 175518039"
   },
   {
-   "url": "https://finance.yahoo.com/news/stock-market-today-jan-2-164540630.html",
-   "title": "stock market today jan 2 164540630"
-  },
-  {
-   "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026",
-   "title": "Fed\u2019s Interest Rate Decision: December 9, 2026 - dshort - Advisor Perspectives"
+   "url": "https://kpmg.com/us/en/articles/2026/december-2026-fed-primer.html",
+   "title": "Fed hikes, signals more to come"
   }
  ],
- "generated": "2026-12-22 10:01"
+ "generated": "2026-12-22 15:01"
 }
